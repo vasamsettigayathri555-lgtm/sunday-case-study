@@ -1,0 +1,334 @@
+External_Id,First_Name,Last_Name,Title,Email,Account_External_Id,Owner_External_Id
+CON-0001,Oakley,Brennan,IT / Systems Manager,oakley.brennan@tidewaterdiner.example,ACC-0001,USR-014
+CON-0002,Ocean,Thorne,Marketing Manager,ocean.thorne@tidewaterdiner.example,ACC-0001,USR-014
+CON-0003,Sage,Sutton,Regional Manager,sage.sutton@tidewaterdiner.example,ACC-0001,USR-014
+CON-0004,Rowan,Galloway,Regional Manager,rowan.galloway@tidewaterdiner.example,ACC-0001,USR-014
+CON-0005,Indy,Crowley,HR Manager,indy.crowley@tidewaterdiner.example,ACC-0001,USR-014
+CON-0006,Remy,Underwood,,remy.underwood@tidewaterdiner.example,ACC-0001,USR-014
+CON-0007,Dakota,Hale,Director of Operations,dakota.hale@tidewaterdiner.example,ACC-0001,USR-014
+CON-0008,Yael,Barlow,Marketing Manager,yael.barlow@tidewaterdiner.example,ACC-0001,USR-014
+CON-0009,Logan,Zeller,Finance Manager,logan.zeller@tidewaterdiner.example,ACC-0001,USR-014
+CON-0010,Pat,Everly,Finance Manager,pat.everly@tidewaterdiner.example,ACC-0001,USR-014
+CON-0011,Elliot,Quill,General Manager,elliot.quill@tidewaterdiner.example,ACC-0001,USR-014
+CON-0012,Teagan,Holloway,General Manager,teagan.holloway@tidewaterdiner.example,ACC-0001,USR-014
+CON-0013,Ocean,Upton,Owner / Founder,ocean.upton@tidewaterdiner.example,ACC-0001,USR-014
+CON-0014,Corey,Waverly,Assistant General Manager,corey.waverly@tidewaterdiner.example,ACC-0001,USR-014
+CON-0015,Jules,Ashby,General Manager,jules.ashby@tidewaterdiner.example,ACC-0001,USR-014
+CON-0016,Drew,Lockhart,Regional Manager,drew.lockhart@tidewaterdiner.example,ACC-0001,USR-014
+CON-0017,Riley,Iverson,General Manager,riley.iverson@tidewaterdiner.example,ACC-0001,USR-014
+CON-0018,Pat,Mercer,Restaurant Manager,pat.mercer@tidewaterdiner.example,ACC-0001,USR-014
+CON-0019,Reese,Crowley,General Manager,reese.crowley@tidewaterdiner.example,ACC-0001,USR-014
+CON-0020,Remy,Lockhart,General Manager,remy.lockhart@tidewaterdiner.example,ACC-0001,USR-014
+CON-0021,Ocean,Waverly,General Manager,ocean.waverly@tidewaterdiner.example,ACC-0001,USR-014
+CON-0022,Emerson,Vance,,emerson.vance@tidewaterdiner.example,ACC-0002,USR-014
+CON-0023,Remy,Hale,Owner / Founder,remy.hale@tidewaterdiner.example,ACC-0013,USR-014
+CON-0024,Val,Crowley,IT / Systems Manager,val.crowley@tidewaterdiner.example,ACC-0027,USR-014
+CON-0025,Corey,Ellery,Director of Operations,corey.ellery@tidewaterdiner.example,ACC-0028,USR-014
+CON-0026,Harper,Brennan,,harper.brennan@tidewaterdiner.example,ACC-0034,USR-014
+CON-0027,Taylor,Holloway,Owner / Founder,taylor.holloway@tidewaterdiner.example,ACC-0037,USR-014
+CON-0028,Sam,Fairley,Owner / Founder,sam.fairley@mesaeatery.example,ACC-0042,USR-015
+CON-0029,Corey,Pembrook,Chef,corey.pembrook@mesaeatery.example,ACC-0042,USR-015
+CON-0030,Reese,Waverly,General Manager,reese.waverly@mesaeatery.example,ACC-0042,USR-015
+CON-0031,Ocean,Brennan,Restaurant Manager,ocean.brennan@mesaeatery.example,ACC-0042,USR-015
+CON-0032,Pat,Holloway,General Manager,pat.holloway@mesaeatery.example,ACC-0042,USR-015
+CON-0033,Yael,Vance,General Manager,yael.vance@mesaeatery.example,ACC-0042,USR-015
+CON-0034,Jordan,Calloway,General Manager,jordan.calloway@mesaeatery.example,ACC-0042,USR-015
+CON-0035,Sage,Marsh,Marketing Manager,sage.marsh@mesaeatery.example,ACC-0042,USR-015
+CON-0036,Riley,Fontaine,IT / Systems Manager,riley.fontaine@mesaeatery.example,ACC-0042,USR-015
+CON-0037,Kris,Whitaker,Finance Manager,kris.whitaker@mesaeatery.example,ACC-0042,USR-015
+CON-0038,Riley,Fairley,Restaurant Manager,riley.fairley@mesaeatery.example,ACC-0042,USR-015
+CON-0039,Sage,Norwood,Restaurant Manager,sage.norwood@mesaeatery.example,ACC-0042,USR-015
+CON-0040,Mika,Abbott,General Manager,mika.abbott@mesaeatery.example,ACC-0042,USR-015
+CON-0041,Teagan,Ashby,Beverage Director,teagan.ashby@mesaeatery.example,ACC-0042,USR-015
+CON-0042,Logan,Hale,Marketing Manager,logan.hale@mesaeatery.example,ACC-0042,USR-015
+CON-0043,Shawn,Nolan,General Manager,shawn.nolan@mesaeatery.example,ACC-0042,USR-015
+CON-0044,Logan,Ingram,Beverage Director,logan.ingram@mesaeatery.example,ACC-0042,USR-015
+CON-0045,Sage,Dalton,General Manager,sage.dalton@mesaeatery.example,ACC-0042,USR-015
+CON-0046,Dakota,Ellery,General Manager,dakota.ellery@mesaeatery.example,ACC-0042,USR-015
+CON-0047,Nico,Radley,General Manager,nico.radley@mesaeatery.example,ACC-0043,USR-015
+CON-0048,Skyler,Everly,General Manager,skyler.everly@mesaeatery.example,ACC-0045,USR-015
+CON-0049,Ari,Lockhart,,ari.lockhart@mesaeatery.example,ACC-0047,USR-015
+CON-0050,Remy,Lockhart,Owner / Founder,remy.lockhart@mesaeatery.example,ACC-0050,USR-015
+CON-0051,Wes,Iverson,Restaurant Manager,wes.iverson@mesaeatery.example,ACC-0050,USR-015
+CON-0052,Cameron,Underwood,IT / Systems Manager,cameron.underwood@mesaeatery.example,ACC-0050,USR-015
+CON-0053,Harper,Whitaker,General Manager,harper.whitaker@mesaeatery.example,ACC-0050,USR-015
+CON-0054,Kendall,Keller,General Manager,kendall.keller@mesaeatery.example,ACC-0050,USR-015
+CON-0055,Marley,Garrison,General Manager,marley.garrison@mesaeatery.example,ACC-0050,USR-015
+CON-0056,Yael,Marsh,General Manager,yael.marsh@mesaeatery.example,ACC-0052,USR-015
+CON-0057,Wren,Radley,Restaurant Manager,wren.radley@embertrattoria.example,ACC-0059,USR-006
+CON-0058,Marley,Abbott,General Manager,marley.abbott@embertrattoria.example,ACC-0059,USR-006
+CON-0059,Riley,Fontaine,General Manager,riley.fontaine@embertrattoria.example,ACC-0059,USR-006
+CON-0060,Peyton,Barlow,Chef,peyton.barlow@embertrattoria.example,ACC-0059,USR-006
+CON-0061,Kai,Everly,Assistant General Manager,kai.everly@embertrattoria.example,ACC-0059,USR-006
+CON-0062,Dakota,Fairley,General Manager,dakota.fairley@embertrattoria.example,ACC-0059,USR-006
+CON-0063,Corey,Dalton,Marketing Manager,corey.dalton@embertrattoria.example,ACC-0059,USR-006
+CON-0064,Jules,Mercer,General Manager,jules.mercer@embertrattoria.example,ACC-0059,USR-006
+CON-0065,Harper,Quill,Chef,harper.quill@embertrattoria.example,ACC-0059,USR-006
+CON-0066,Morgan,Everly,Events / Sales Manager,morgan.everly@embertrattoria.example,ACC-0059,USR-006
+CON-0067,Indy,Gentry,Marketing Manager,indy.gentry@embertrattoria.example,ACC-0059,USR-006
+CON-0068,Jordan,Rook,Marketing Manager,jordan.rook@embertrattoria.example,ACC-0059,USR-006
+CON-0069,Toby,Ingram,Finance Manager,toby.ingram@embertrattoria.example,ACC-0059,USR-006
+CON-0070,Gray,Iverson,General Manager,gray.iverson@embertrattoria.example,ACC-0059,USR-006
+CON-0071,Charlie,Gentry,General Manager,charlie.gentry@embertrattoria.example,ACC-0059,USR-006
+CON-0072,Jules,Norwood,Marketing Manager,jules.norwood@embertrattoria.example,ACC-0059,USR-006
+CON-0073,Pat,Ashby,Assistant General Manager,pat.ashby@embertrattoria.example,ACC-0059,USR-006
+CON-0074,Rowan,Mercer,Finance Manager,rowan.mercer@embertrattoria.example,ACC-0059,USR-006
+CON-0075,Cameron,Jarvis,General Manager,cameron.jarvis@embertrattoria.example,ACC-0059,USR-006
+CON-0076,Gray,Hale,Assistant General Manager,gray.hale@embertrattoria.example,ACC-0059,USR-006
+CON-0077,Yael,Nolan,Restaurant Manager,yael.nolan@embertrattoria.example,ACC-0059,USR-006
+CON-0078,Riley,Kingsley,Other Staff,riley.kingsley@embertrattoria.example,ACC-0059,USR-006
+CON-0079,Harper,Upton,Restaurant Manager,harper.upton@embertrattoria.example,ACC-0059,USR-006
+CON-0080,Ocean,Upton,Assistant General Manager,ocean.upton@embertrattoria.example,ACC-0059,USR-006
+CON-0081,Riley,Keller,Restaurant Manager,riley.keller@embertrattoria.example,ACC-0064,USR-006
+CON-0082,Zion,Brennan,,zion.brennan@embertrattoria.example,ACC-0065,USR-006
+CON-0083,Taylor,Bramble,Owner / Founder,taylor.bramble@oliveburgerco.example,ACC-0076,USR-026
+CON-0084,Mika,Thorne,Owner / Founder,mika.thorne@oliveburgerco.example,ACC-0076,USR-026
+CON-0085,Robin,Quill,Director of Operations,robin.quill@oliveburgerco.example,ACC-0076,USR-026
+CON-0086,Ellis,Ashby,HR Manager,ellis.ashby@oliveburgerco.example,ACC-0076,USR-026
+CON-0087,Lane,Ellery,Marketing Manager,lane.ellery@oliveburgerco.example,ACC-0076,USR-026
+CON-0088,Remy,Fenwick,Director of Operations,remy.fenwick@oliveburgerco.example,ACC-0076,USR-026
+CON-0089,Remy,Sterling,Director of Operations,remy.sterling@oliveburgerco.example,ACC-0076,USR-026
+CON-0090,Logan,Oakes,Other Staff,logan.oakes@oliveburgerco.example,ACC-0076,USR-026
+CON-0091,Remy,Quill,Finance Manager,remy.quill@oliveburgerco.example,ACC-0076,USR-026
+CON-0092,Toby,Keller,Beverage Director,toby.keller@oliveburgerco.example,ACC-0076,USR-026
+CON-0093,Ocean,Sutton,General Manager,ocean.sutton@oliveburgerco.example,ACC-0076,USR-026
+CON-0094,Riley,Delancey,General Manager,riley.delancey@oliveburgerco.example,ACC-0076,USR-026
+CON-0095,Val,Gentry,Chef,val.gentry@oliveburgerco.example,ACC-0076,USR-026
+CON-0096,Wren,Ashby,General Manager,wren.ashby@oliveburgerco.example,ACC-0076,USR-026
+CON-0097,Pat,Gentry,General Manager,pat.gentry@oliveburgerco.example,ACC-0076,USR-026
+CON-0098,Hayden,Lockhart,General Manager,hayden.lockhart@oliveburgerco.example,ACC-0076,USR-026
+CON-0099,Elliot,Ingram,Assistant General Manager,elliot.ingram@oliveburgerco.example,ACC-0076,USR-026
+CON-0100,Corey,Dempsey,General Manager,corey.dempsey@oliveburgerco.example,ACC-0076,USR-026
+CON-0101,Morgan,Easton,Restaurant Manager,morgan.easton@oliveburgerco.example,ACC-0076,USR-026
+CON-0102,Lou,Nolan,Marketing Manager,lou.nolan@oliveburgerco.example,ACC-0076,USR-026
+CON-0103,Hayden,Fairley,Restaurant Manager,hayden.fairley@oliveburgerco.example,ACC-0076,USR-026
+CON-0104,Kendall,Mercer,General Manager,kendall.mercer@oliveburgerco.example,ACC-0076,USR-026
+CON-0105,Sage,Pembrook,,sage.pembrook@oliveburgerco.example,ACC-0083,USR-026
+CON-0106,Jordan,Everly,Director of Operations,jordan.everly@oliveburgerco.example,ACC-0084,USR-026
+CON-0107,Toby,Marsh,Restaurant Manager,toby.marsh@mesaoysterbar.example,ACC-0091,USR-014
+CON-0108,Oakley,Calloway,Restaurant Manager,oakley.calloway@mesaoysterbar.example,ACC-0091,USR-014
+CON-0109,Riley,Vance,HR Manager,riley.vance@mesaoysterbar.example,ACC-0091,USR-014
+CON-0110,Wren,Keller,IT / Systems Manager,wren.keller@mesaoysterbar.example,ACC-0091,USR-014
+CON-0111,Zion,Lockhart,Owner / Founder,zion.lockhart@mesaoysterbar.example,ACC-0091,USR-014
+CON-0112,Hayden,Rook,Restaurant Manager,hayden.rook@mesaoysterbar.example,ACC-0091,USR-014
+CON-0113,Kendall,Yates,Assistant General Manager,kendall.yates@mesaoysterbar.example,ACC-0091,USR-014
+CON-0114,Rowan,Fontaine,General Manager,rowan.fontaine@mesaoysterbar.example,ACC-0091,USR-014
+CON-0115,Emerson,Thorne,Chef,emerson.thorne@mesaoysterbar.example,ACC-0091,USR-014
+CON-0116,Frankie,Whitaker,General Manager,frankie.whitaker@mesaoysterbar.example,ACC-0092,USR-014
+CON-0117,Jesse,Norwood,Owner / Founder,jesse.norwood@mesaoysterbar.example,ACC-0093,USR-014
+CON-0118,Taylor,Ingram,Restaurant Manager,taylor.ingram@mesaoysterbar.example,ACC-0093,USR-014
+CON-0119,Jamie,Ingram,Director of Operations,jamie.ingram@mesaoysterbar.example,ACC-0094,USR-014
+CON-0120,Avery,Mercer,Assistant General Manager,avery.mercer@mesaoysterbar.example,ACC-0095,USR-014
+CON-0121,Toby,Crowley,Restaurant Manager,toby.crowley@mesaoysterbar.example,ACC-0104,USR-014
+CON-0122,Shawn,Fontaine,Other Staff,shawn.fontaine@larkspurbrasserie.example,ACC-0105,USR-004
+CON-0123,Rowan,Dempsey,Other Staff,rowan.dempsey@larkspurbrasserie.example,ACC-0105,USR-004
+CON-0124,Kai,Dempsey,IT / Systems Manager,kai.dempsey@larkspurbrasserie.example,ACC-0105,USR-004
+CON-0125,Sam,Holloway,Restaurant Manager,sam.holloway@larkspurbrasserie.example,ACC-0105,USR-004
+CON-0126,Drew,Kingsley,Marketing Manager,drew.kingsley@larkspurbrasserie.example,ACC-0105,USR-004
+CON-0127,Shawn,Fairley,,shawn.fairley@larkspurbrasserie.example,ACC-0105,USR-004
+CON-0128,Jesse,Abbott,Marketing Manager,jesse.abbott@larkspurbrasserie.example,ACC-0105,USR-004
+CON-0129,Finley,Quill,General Manager,finley.quill@larkspurbrasserie.example,ACC-0105,USR-004
+CON-0130,Rowan,Abbott,General Manager,rowan.abbott@larkspurbrasserie.example,ACC-0105,USR-004
+CON-0131,Pat,Easton,Other Staff,pat.easton@larkspurbrasserie.example,ACC-0108,USR-027
+CON-0132,Marley,Fontaine,,marley.fontaine@larkspurbrasserie.example,ACC-0111,USR-027
+CON-0133,Marley,Nolan,,marley.nolan@larkspurbrasserie.example,ACC-0115,USR-027
+CON-0134,Riley,Radley,,riley.radley@larkspurbrasserie.example,ACC-0115,USR-027
+CON-0135,Jamie,Ingram,,jamie.ingram@larkspurbrasserie.example,ACC-0116,USR-027
+CON-0136,Ellis,Bramble,,ellis.bramble@larkspurbrasserie.example,ACC-0119,USR-027
+CON-0137,Avery,Barlow,Other Staff,avery.barlow@mesatavern.example,ACC-0120,USR-017
+CON-0138,Quinn,Fairley,Other Staff,quinn.fairley@mesatavern.example,ACC-0120,USR-017
+CON-0139,Indy,Thorne,Owner / Founder,indy.thorne@mesatavern.example,ACC-0120,USR-017
+CON-0140,Bailey,Nolan,Marketing Manager,bailey.nolan@mesatavern.example,ACC-0120,USR-017
+CON-0141,Mika,Garrison,Beverage Director,mika.garrison@mesatavern.example,ACC-0120,USR-017
+CON-0142,Mika,Barlow,General Manager,mika.barlow@mesatavern.example,ACC-0120,USR-017
+CON-0143,Kai,Kingsley,Restaurant Manager,kai.kingsley@mesatavern.example,ACC-0120,USR-017
+CON-0144,Pat,Fontaine,Restaurant Manager,pat.fontaine@mesatavern.example,ACC-0120,USR-017
+CON-0145,Zion,Oakes,Chef,zion.oakes@mesatavern.example,ACC-0120,USR-017
+CON-0146,Teagan,Tolliver,Marketing Manager,teagan.tolliver@mesatavern.example,ACC-0120,USR-017
+CON-0147,Jordan,Ashby,Owner / Founder,jordan.ashby@mesatavern.example,ACC-0120,USR-017
+CON-0148,Nico,Hale,Marketing Manager,nico.hale@mesatavern.example,ACC-0120,USR-017
+CON-0149,Frankie,Dalton,Marketing Manager,frankie.dalton@mesatavern.example,ACC-0120,USR-017
+CON-0150,Kris,Kingsley,IT / Systems Manager,kris.kingsley@mesatavern.example,ACC-0120,USR-017
+CON-0151,Riley,Mercer,Beverage Director,riley.mercer@mesatavern.example,ACC-0120,USR-017
+CON-0152,Remy,Quill,General Manager,remy.quill@mesatavern.example,ACC-0120,USR-017
+CON-0153,Dakota,Whitaker,Chef,dakota.whitaker@mesatavern.example,ACC-0120,USR-017
+CON-0154,Peyton,Kingsley,Regional Manager,peyton.kingsley@mesatavern.example,ACC-0120,USR-017
+CON-0155,Wren,Brennan,IT / Systems Manager,wren.brennan@mesatavern.example,ACC-0120,USR-017
+CON-0156,Charlie,Abbott,Finance Manager,charlie.abbott@mesatavern.example,ACC-0120,USR-017
+CON-0157,Oakley,Fontaine,Director of Operations,oakley.fontaine@mesatavern.example,ACC-0120,USR-017
+CON-0158,Marley,Fenwick,Marketing Manager,marley.fenwick@mesatavern.example,ACC-0120,USR-017
+CON-0159,Lou,Everly,HR Manager,lou.everly@mesatavern.example,ACC-0120,USR-017
+CON-0160,Robin,Carver,Restaurant Manager,robin.carver@mesatavern.example,ACC-0120,USR-017
+CON-0161,Corey,Delancey,General Manager,corey.delancey@mesatavern.example,ACC-0120,USR-017
+CON-0162,Teagan,Sutton,HR Manager,teagan.sutton@mesatavern.example,ACC-0120,USR-017
+CON-0163,Kendall,Upton,Beverage Director,kendall.upton@mesatavern.example,ACC-0120,USR-017
+CON-0164,Quinn,Vance,Marketing Manager,quinn.vance@mesatavern.example,ACC-0121,USR-017
+CON-0165,Drew,Kingsley,Finance Manager,drew.kingsley@mesatavern.example,ACC-0122,USR-017
+CON-0166,Robin,Prescott,General Manager,robin.prescott@mesatavern.example,ACC-0122,USR-017
+CON-0167,Zion,Gentry,General Manager,zion.gentry@mesatavern.example,ACC-0122,USR-017
+CON-0168,Pat,Sutton,Director of Operations,pat.sutton@mesatavern.example,ACC-0123,USR-017
+CON-0169,Jesse,Hale,,jesse.hale@mesatavern.example,ACC-0125,USR-017
+CON-0170,Cameron,Prescott,,cameron.prescott@mesatavern.example,ACC-0126,USR-017
+CON-0171,Morgan,Waverly,,morgan.waverly@mesatavern.example,ACC-0128,USR-017
+CON-0172,Elliot,Thorne,General Manager,elliot.thorne@mesatavern.example,ACC-0129,USR-017
+CON-0173,Gray,Mercer,Director of Operations,gray.mercer@mesatavern.example,ACC-0131,USR-017
+CON-0174,Lane,Yates,Restaurant Manager,lane.yates@mesatavern.example,ACC-0132,USR-017
+CON-0175,Drew,Nolan,Owner / Founder,drew.nolan@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0176,Noel,Marsh,Owner / Founder,noel.marsh@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0177,Reese,Sutton,Owner / Founder,reese.sutton@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0178,Taylor,Calloway,Restaurant Manager,taylor.calloway@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0179,Jesse,Ingram,Events / Sales Manager,jesse.ingram@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0180,Wes,Zeller,Marketing Manager,wes.zeller@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0181,Mika,Ingram,Restaurant Manager,mika.ingram@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0182,Ari,Fontaine,Events / Sales Manager,ari.fontaine@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0183,Wes,Jarvis,Assistant General Manager,wes.jarvis@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0184,Ellis,Lockhart,Events / Sales Manager,ellis.lockhart@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0185,Reese,Keller,General Manager,reese.keller@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0186,Wren,Kingsley,Events / Sales Manager,wren.kingsley@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0187,Zion,Upton,Assistant General Manager,zion.upton@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0188,Micah,Sutton,Restaurant Manager,micah.sutton@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0189,Zion,Brennan,Beverage Director,zion.brennan@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0190,Morgan,Rook,HR Manager,morgan.rook@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0191,Logan,Keller,General Manager,logan.keller@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0192,Wes,Crowley,Events / Sales Manager,wes.crowley@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0193,Reese,Galloway,Director of Operations,reese.galloway@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0194,Logan,Calloway,Events / Sales Manager,logan.calloway@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0195,Shawn,Upton,Events / Sales Manager,shawn.upton@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0196,Remy,Fontaine,Events / Sales Manager,remy.fontaine@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0197,Jesse,Fontaine,Restaurant Manager,jesse.fontaine@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0198,Noel,Iverson,Restaurant Manager,noel.iverson@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0199,Finley,Prescott,Beverage Director,finley.prescott@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0200,Micah,Quill,Restaurant Manager,micah.quill@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0201,Noel,Mercer,Beverage Director,noel.mercer@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0202,Sage,Abbott,Events / Sales Manager,sage.abbott@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0203,Corey,Hale,Restaurant Manager,corey.hale@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0204,Marley,Gentry,Restaurant Manager,marley.gentry@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0205,Morgan,Calloway,Restaurant Manager,morgan.calloway@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0206,Taylor,Holloway,Events / Sales Manager,taylor.holloway@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0207,Blake,Prescott,Events / Sales Manager,blake.prescott@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0208,Parker,Ellery,Assistant General Manager,parker.ellery@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0209,Zion,Sutton,HR Manager,zion.sutton@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0210,Morgan,Sutton,Events / Sales Manager,morgan.sutton@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0211,Marley,Fontaine,HR Manager,marley.fontaine@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0212,Kai,Upton,Restaurant Manager,kai.upton@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0213,Reese,Jarvis,Restaurant Manager,reese.jarvis@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0214,Kris,Radley,HR Manager,kris.radley@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0215,Harper,Zeller,General Manager,harper.zeller@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0216,Teagan,Upton,Restaurant Manager,teagan.upton@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0217,Yael,Marsh,Restaurant Manager,yael.marsh@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0218,Noel,Sterling,Marketing Manager,noel.sterling@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0219,Reese,Calloway,General Manager,reese.calloway@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0220,Jamie,Fontaine,Assistant General Manager,jamie.fontaine@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0221,Val,Tolliver,Finance Manager,val.tolliver@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0222,Corey,Galloway,Finance Manager,corey.galloway@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0223,Wes,Quill,Director of Operations,wes.quill@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0224,Logan,Nolan,Restaurant Manager,logan.nolan@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0225,Emerson,Kingsley,IT / Systems Manager,emerson.kingsley@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0226,Teagan,Yates,Restaurant Manager,teagan.yates@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0227,Robin,Delancey,Restaurant Manager,robin.delancey@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0228,Frankie,Zeller,Restaurant Manager,frankie.zeller@hearthnoodlehouse.example,ACC-0145,USR-004
+CON-0229,Dakota,Fenwick,Restaurant Manager,dakota.fenwick@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0230,Harper,Ashby,Other Staff,harper.ashby@hearthnoodlehouse.example,ACC-0145,USR-010
+CON-0231,Yael,Tolliver,General Manager,yael.tolliver@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0232,Emerson,Upton,HR Manager,emerson.upton@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0233,Avery,Carver,HR Manager,avery.carver@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0234,Teagan,Marsh,Restaurant Manager,teagan.marsh@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0235,Wren,Dalton,Chef,wren.dalton@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0236,Peyton,Waverly,IT / Systems Manager,peyton.waverly@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0237,Devon,Gentry,Finance Manager,devon.gentry@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0238,Charlie,Calloway,Finance Manager,charlie.calloway@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0239,Bailey,Quill,Owner / Founder,bailey.quill@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0240,Hollis,Thorne,Restaurant Manager,hollis.thorne@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0241,Jesse,Galloway,Regional Manager,jesse.galloway@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0242,Parker,Fontaine,Restaurant Manager,parker.fontaine@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0243,Elliot,Nolan,IT / Systems Manager,elliot.nolan@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0244,Skyler,Nolan,Regional Manager,skyler.nolan@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0245,Sam,Yates,General Manager,sam.yates@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0246,Kris,Crowley,IT / Systems Manager,kris.crowley@hearthnoodlehouse.example,ACC-0145,USR-006
+CON-0247,Skyler,Oakes,General Manager,skyler.oakes@hearthnoodlehouse.example,ACC-0149,USR-006
+CON-0248,Lou,Sterling,,lou.sterling@hearthnoodlehouse.example,ACC-0149,USR-006
+CON-0249,Robin,Zeller,Assistant General Manager,robin.zeller@hearthnoodlehouse.example,ACC-0164,USR-006
+CON-0250,Morgan,Easton,Owner / Founder,morgan.easton@wildryebrasserie.example,ACC-0166,USR-016
+CON-0251,Ellis,Mercer,Owner / Founder,ellis.mercer@wildryebrasserie.example,ACC-0166,USR-016
+CON-0252,Peyton,Delancey,Restaurant Manager,peyton.delancey@wildryebrasserie.example,ACC-0166,USR-016
+CON-0253,Noel,Iverson,Restaurant Manager,noel.iverson@wildryebrasserie.example,ACC-0166,USR-016
+CON-0254,Wren,Fairley,Restaurant Manager,wren.fairley@wildryebrasserie.example,ACC-0166,USR-016
+CON-0255,Kris,Dempsey,General Manager,kris.dempsey@bramblesocial.example,ACC-0171,USR-004
+CON-0256,Pat,Tolliver,Owner / Founder,pat.tolliver@bramblesocial.example,ACC-0171,USR-004
+CON-0257,Taylor,Iverson,Restaurant Manager,taylor.iverson@bramblesocial.example,ACC-0171,USR-004
+CON-0258,Logan,Calloway,Restaurant Manager,logan.calloway@bramblesocial.example,ACC-0171,USR-004
+CON-0259,Mika,Ashby,Finance Manager,mika.ashby@wildryebrasserie.example,ACC-0173,USR-016
+CON-0260,Hayden,Waverly,Owner / Founder,hayden.waverly@quarrykitchen.example,ACC-0178,USR-006
+CON-0261,Charlie,Zeller,,charlie.zeller@quarrykitchen.example,ACC-0178,USR-006
+CON-0262,Micah,Vance,Director of Operations,micah.vance@quarrykitchen.example,ACC-0178,USR-006
+CON-0263,Sam,Bramble,Director of Operations,sam.bramble@quarrykitchen.example,ACC-0178,USR-006
+CON-0264,Nico,Prescott,Finance Manager,nico.prescott@quarrykitchen.example,ACC-0178,USR-006
+CON-0265,Kendall,Zeller,General Manager,kendall.zeller@quarrykitchen.example,ACC-0178,USR-006
+CON-0266,Zion,Nolan,Marketing Manager,zion.nolan@quarrykitchen.example,ACC-0183,USR-006
+CON-0267,Sam,Lowell,,sam.lowell@quarrykitchen.example,ACC-0190,USR-006
+CON-0268,Micah,Abbott,,micah.abbott@quarrykitchen.example,ACC-0194,USR-006
+CON-0269,Lane,Garrison,General Manager,lane.garrison@quarrykitchen.example,ACC-0201,USR-006
+CON-0270,Elliot,Tolliver,,elliot.tolliver@quarrykitchen.example,ACC-0202,USR-006
+CON-0271,Lane,Garrison,Finance Manager,lane.garrison@ironleafsocial.example,ACC-0203,USR-013
+CON-0272,Rowan,Gentry,HR Manager,rowan.gentry@ironleafsocial.example,ACC-0203,USR-013
+CON-0273,Jordan,Quill,Marketing Manager,jordan.quill@ironleafsocial.example,ACC-0203,USR-013
+CON-0274,Lane,Iverson,Director of Operations,lane.iverson@ironleafsocial.example,ACC-0203,USR-013
+CON-0275,Skyler,Keller,Director of Operations,skyler.keller@ironleafsocial.example,ACC-0203,USR-013
+CON-0276,Cameron,Jarvis,Other Staff,cameron.jarvis@ironleafsocial.example,ACC-0203,USR-013
+CON-0277,Casey,Hale,Other Staff,casey.hale@ironleafsocial.example,ACC-0203,USR-013
+CON-0278,Finley,Dempsey,Owner / Founder,finley.dempsey@mesacantina.example,ACC-0220,USR-030
+CON-0279,Riley,Fenwick,Owner / Founder,riley.fenwick@brassoysterbar.example,ACC-0221,USR-004
+CON-0280,Wes,Sutton,Restaurant Manager,wes.sutton@brassoysterbar.example,ACC-0221,USR-004
+CON-0281,Sam,Rook,Owner / Founder,sam.rook@brassoysterbar.example,ACC-0221,USR-004
+CON-0282,Devon,Quill,Other Staff,devon.quill@brassoysterbar.example,ACC-0221,USR-004
+CON-0283,Remy,Thorne,Other Staff,remy.thorne@brassoysterbar.example,ACC-0221,USR-004
+CON-0284,Devon,Zeller,Marketing Manager,devon.zeller@brassoysterbar.example,ACC-0221,USR-004
+CON-0285,Oakley,Quill,Other Staff,oakley.quill@brassoysterbar.example,ACC-0221,USR-004
+CON-0286,Ocean,Marsh,Owner / Founder,ocean.marsh@brassoysterbar.example,ACC-0221,USR-004
+CON-0287,Casey,Galloway,Other Staff,casey.galloway@brassoysterbar.example,ACC-0221,USR-004
+CON-0288,Devon,Barlow,Marketing Manager,devon.barlow@brassoysterbar.example,ACC-0221,USR-004
+CON-0289,Indy,Kingsley,HR Manager,indy.kingsley@brassoysterbar.example,ACC-0221,USR-004
+CON-0290,Finley,Kingsley,Owner / Founder,finley.kingsley@brassoysterbar.example,ACC-0221,USR-004
+CON-0291,Bailey,Ellery,,bailey.ellery@brassoysterbar.example,ACC-0237,USR-022
+CON-0292,Indy,Dalton,,indy.dalton@brassoysterbar.example,ACC-0237,USR-022
+CON-0293,Dakota,Sutton,,dakota.sutton@brassoysterbar.example,ACC-0237,USR-022
+CON-0294,Bailey,Whitaker,,bailey.whitaker@brassoysterbar.example,ACC-0252,USR-022
+CON-0295,Wes,Fairley,,wes.fairley@brassoysterbar.example,ACC-0253,USR-022
+CON-0296,Emerson,Galloway,,emerson.galloway@brassoysterbar.example,ACC-0253,USR-022
+CON-0297,Noel,Garrison,Owner / Founder,noel.garrison@cinderbrasserie.example,ACC-0262,USR-011
+CON-0298,Casey,Yates,IT / Systems Manager,casey.yates@cinderbrasserie.example,ACC-0262,USR-011
+CON-0299,Sage,Fairley,General Manager,sage.fairley@cinderbrasserie.example,ACC-0262,USR-011
+CON-0300,Jesse,Vance,,jesse.vance@cinderbrasserie.example,ACC-0263,USR-009
+CON-0301,Ocean,Fontaine,Restaurant Manager,ocean.fontaine@cinderbrasserie.example,ACC-0266,USR-009
+CON-0302,Micah,Yates,Owner / Founder,micah.yates@emberbrasserie.example,ACC-0269,USR-011
+CON-0303,Hayden,Abbott,General Manager,hayden.abbott@emberbrasserie.example,ACC-0269,USR-011
+CON-0304,Ari,Hale,General Manager,ari.hale@emberbrasserie.example,ACC-0269,USR-011
+CON-0305,Peyton,Ingram,Events / Sales Manager,peyton.ingram@emberbrasserie.example,ACC-0269,USR-011
+CON-0306,Nico,Jarvis,,nico.jarvis@cinderbrasserie.example,ACC-0272,USR-009
+CON-0307,Sam,Zeller,,sam.zeller@cinderbrasserie.example,ACC-0275,USR-009
+CON-0308,Quinn,Rook,,quinn.rook@cinderbrasserie.example,ACC-0278,USR-009
+CON-0309,Shawn,Fenwick,,shawn.fenwick@cinderbrasserie.example,ACC-0278,USR-009
+CON-0310,Casey,Crowley,,casey.crowley@cinderbrasserie.example,ACC-0280,USR-009
+CON-0311,Charlie,Hale,General Manager,charlie.hale@bramblenoodlehouse.example,ACC-0286,USR-012
+CON-0312,Gray,Everly,,gray.everly@bramblenoodlehouse.example,ACC-0286,USR-012
+CON-0313,Kai,Jarvis,HR Manager,kai.jarvis@bramblenoodlehouse.example,ACC-0287,USR-012
+CON-0314,Devon,Mercer,,devon.mercer@bramblenoodlehouse.example,ACC-0288,USR-012
+CON-0315,Shawn,Dempsey,General Manager,shawn.dempsey@bramblenoodlehouse.example,ACC-0290,USR-012
+CON-0316,Riley,Waverly,Regional Manager,riley.waverly@bramblenoodlehouse.example,ACC-0290,USR-012
+CON-0317,Val,Radley,Owner / Founder,val.radley@bramblenoodlehouse.example,ACC-0290,USR-012
+CON-0318,Jordan,Norwood,Finance Manager,jordan.norwood@bramblenoodlehouse.example,ACC-0290,USR-012
+CON-0319,Jamie,Galloway,Finance Manager,jamie.galloway@bramblenoodlehouse.example,ACC-0290,USR-012
+CON-0320,Jamie,Iverson,General Manager,jamie.iverson@bramblenoodlehouse.example,ACC-0291,USR-012
+CON-0321,Lane,Oakes,Assistant General Manager,lane.oakes@bramblenoodlehouse.example,ACC-0293,USR-012
+CON-0322,Harper,Tolliver,,harper.tolliver@bramblenoodlehouse.example,ACC-0294,USR-012
+CON-0323,Harper,Thorne,General Manager,harper.thorne@bramblenoodlehouse.example,ACC-0295,USR-012
+CON-0324,Ari,Vance,Director of Operations,ari.vance@ironleaftrattoria.example,ACC-0297,USR-001
+CON-0325,Shawn,Barlow,Assistant General Manager,shawn.barlow@ironleaftrattoria.example,ACC-0297,USR-001
+CON-0326,Frankie,Fenwick,Assistant General Manager,frankie.fenwick@ironleaftrattoria.example,ACC-0297,USR-001
+CON-0327,Blake,Abbott,,blake.abbott@ironleaftrattoria.example,ACC-0300,USR-027
+CON-0328,Corey,Easton,Finance Manager,corey.easton@ironleaftrattoria.example,ACC-0300,USR-027
+CON-0329,Jamie,Upton,,jamie.upton@ironleaftrattoria.example,ACC-0305,USR-027
+CON-0330,Remy,Fontaine,,remy.fontaine@ironleaftrattoria.example,ACC-0308,USR-027
+CON-0331,Kendall,Everly,General Manager,kendall.everly@ironleaftrattoria.example,ACC-0308,USR-027
+CON-0332,Kai,Galloway,Owner / Founder,kai.galloway@saffronkitchen.example,ACC-0310,USR-004
+CON-0333,Riley,Gentry,,riley.gentry@saffronkitchen.example,ACC-0318,USR-003

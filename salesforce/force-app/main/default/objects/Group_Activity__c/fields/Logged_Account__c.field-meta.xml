@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Logged_Account__c</fullName>
+    <label>Logged Account</label>
+    <description>The account Salesforce derived for the activity. Master-detail, so the row inherits that account's sharing.</description>
+    <referenceTo>Account</referenceTo>
+    <relationshipLabel>Group Activities (logged here)</relationshipLabel>
+    <relationshipName>Logged_Group_Activities</relationshipName>
+    <relationshipOrder>0</relationshipOrder>
+    <reparentableMasterDetail>true</reparentableMasterDetail>
+    <type>MasterDetail</type>
+    <writeRequiresMasterRead>false</writeRequiresMasterRead>
+</CustomField>

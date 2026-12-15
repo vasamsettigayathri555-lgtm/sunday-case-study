@@ -1,0 +1,3 @@
+.spinner { min-height: 4rem; }
+.people { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; }
+.subject { font-weight: 600; text-align: left; white-space: normal; }

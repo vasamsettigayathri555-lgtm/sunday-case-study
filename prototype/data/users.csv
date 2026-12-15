@@ -1,0 +1,41 @@
+External_Id,First_Name,Last_Name,Team,Is_Active
+USR-001,Kendall,Jarvis,Sales Leadership,true
+USR-002,Charlie,Tolliver,Sales Leadership,true
+USR-003,Integration,User,Integration User,true
+USR-004,Riley,Ellery,Account Executive,true
+USR-005,Pat,Kingsley,Onboarding & Activation,false
+USR-006,Jamie,Yates,Account Management,true
+USR-007,Integration,Admin,Integration User,true
+USR-008,Wren,Dalton,Onboarding & Activation,true
+USR-009,Yael,Holloway,Onboarding & Activation,true
+USR-010,Emerson,Carver,Account Management,true
+USR-011,Taylor,Calloway,Account Executive,true
+USR-012,Elliot,Ellery,Onboarding & Activation,true
+USR-013,Logan,Fenwick,Account Executive,true
+USR-014,Shawn,Calloway,Account Management,true
+USR-015,Riley,Marsh,Onboarding & Activation,true
+USR-016,Quinn,Oakes,Account Management,true
+USR-017,Corey,Sterling,Account Management,true
+USR-018,Wren,Dalton,Sales Leadership,false
+USR-019,Toby,Norwood,Account Executive,false
+USR-020,Charlie,Dalton,SDR,true
+USR-021,Hayden,Carver,Onboarding & Activation,true
+USR-022,Shawn,Iverson,Account Management,true
+USR-023,Finley,Brennan,Account Executive,true
+USR-024,Reese,Kingsley,Account Management,true
+USR-025,Quinn,Marsh,Sales Leadership,true
+USR-026,Harper,Lockhart,Account Management,true
+USR-027,Pat,Waverly,Account Management,true
+USR-028,Rowan,Garrison,Account Management,true
+USR-029,Wren,Marsh,Account Executive,false
+USR-030,Corey,Mercer,Account Executive,true
+USR-031,Sage,Garrison,Account Executive,true
+USR-032,Shawn,Crowley,Sales Leadership,false
+USR-033,Morgan,Marsh,Account Executive,true
+USR-034,Riley,Rook,SDR Manager,false
+USR-035,Emerson,Gentry,SDR,true
+USR-036,Gray,Kingsley,Account Executive,true
+USR-037,Frankie,Galloway,SDR,false
+USR-038,Kendall,Easton,Account Management,true
+USR-039,Wren,Easton,Account Management,true
+USR-040,Sage,Thorne,Sales Leadership,true

@@ -1,0 +1,863 @@
+External_Id,Subject,Task_Subtype,Type,Status,Activity_Date,Created_Date,Call_Duration_Seconds,Account_External_Id,Related_To_Type,Contact_External_Id,Owner_External_Id
+TSK-00001,Following up on our call,Task,Automated Log,Completed,2026-08-04,2026-08-04T06:03:26Z,,ACC-0280,Account,CON-0310,USR-003
+TSK-00002,Email: Re: Training session for your team,Email,,Completed,2026-08-04,2026-08-04T14:58:23Z,,ACC-0120,Account,CON-0156,USR-017
+TSK-00003,Pricing proposal for Larkspur Brasserie,Task,Touchpoint,Completed,2026-08-04,2026-08-04T15:40:55Z,,ACC-0111,Account,,USR-022
+TSK-00004,Email: Re: Training session for your team,Email,,Completed,2026-08-04,2026-08-04T20:49:53Z,,ACC-0043,Account,CON-0047,USR-015
+TSK-00005,Email: Re: Staff incentive program,Email,,Completed,2026-08-05,2026-08-05T14:37:47Z,,ACC-0027,Account,CON-0024,USR-014
+TSK-00006,Email: Quick question about your POS,Email,,Completed,2026-08-05,2026-08-05T14:58:38Z,,ACC-0300,Account,CON-0327,USR-027
+TSK-00007,Email: Re: Rollout to additional locations,Email,,Completed,2026-08-05,2026-08-05T14:58:43Z,,ACC-0300,Account,CON-0327,USR-027
+TSK-00008,Replied: Re: Rollout to additional locations,Email,Email,Completed,2026-08-05,2026-08-05T14:59:31Z,,ACC-0300,Account,CON-0327,USR-019
+TSK-00009,Email: Re: Training session for your team,Email,,Completed,2026-08-05,2026-08-05T15:23:12Z,,ACC-0043,Account,CON-0047,USR-015
+TSK-00010,Email: FW: Training session for your team,Email,,Completed,2026-08-05,2026-08-05T16:28:56Z,,ACC-0042,Account,CON-0031,USR-015
+TSK-00011,Menu and POS setup,Task,Touchpoint,Completed,2026-08-05,2026-08-05T17:06:23Z,,ACC-0278,Account,,USR-009
+TSK-00012,Tips payout question,Email,Email,Completed,2026-08-06,2026-08-06T15:02:01Z,,ACC-0105,Opportunity,CON-0127,USR-004
+TSK-00013,Next steps for your locations,Call,Cold call,Completed,2026-08-06,2026-08-06T15:29:43Z,,ACC-0310,Account,,USR-019
+TSK-00014,Partnership discussion,Email,Email,Completed,2026-08-06,2026-08-06T15:56:11Z,,ACC-0318,Account,CON-0333,USR-019
+TSK-00015,Terminal delivery update,Email,Email,Completed,2026-08-06,2026-08-06T16:01:17Z,,ACC-0297,Opportunity,CON-0324,USR-019
+TSK-00016,Email: Re: Training session for your team,Email,,Completed,2026-08-06,2026-08-06T16:19:54Z,,ACC-0120,Account,CON-0156,USR-017
+TSK-00017,Email: Pricing proposal for Tidewater Diner,Email,,Completed,2026-08-06,2026-08-06T18:07:52Z,,ACC-0001,Account,CON-0007,USR-014
+TSK-00018,Email: Re: FW: Training session for your team,Email,,Completed,2026-08-06,2026-08-06T18:08:45Z,,ACC-0042,Account,CON-0031,USR-015
+TSK-00019,Email: Re: Training session for your team,Email,,Completed,2026-08-06,2026-08-06T18:32:17Z,,ACC-0120,Account,CON-0156,USR-017
+TSK-00020,Email: Re: Terminal delivery update,Email,,Completed,2026-08-06,2026-08-06T19:15:51Z,,ACC-0122,Account,CON-0165,USR-017
+TSK-00021,Email: Meeting request,Email,,Completed,2026-08-06,2026-08-06T19:36:49Z,,ACC-0050,Account,CON-0052,USR-015
+TSK-00022,Email: Meeting request,Email,,Completed,2026-08-06,2026-08-06T19:36:55Z,,ACC-0050,Account,CON-0052,USR-010
+TSK-00023,Contract for review,Task,Touchpoint,Completed,2026-08-06,2026-08-06T21:07:36Z,,ACC-0278,Account,,USR-009
+TSK-00024,Next steps for your locations,Call,Cold call,Completed,2026-08-07,2026-08-07T04:15:13Z,,ACC-0297,Account,,USR-019
+TSK-00025,Replied: Re: Terminal delivery update,Email,Email,Completed,2026-08-07,2026-08-07T12:59:31Z,,ACC-0145,Account,CON-0240,USR-023
+TSK-00026,Replied: Re: Terminal delivery update,Email,Email,Completed,2026-08-07,2026-08-07T13:00:32Z,,ACC-0145,Account,CON-0240,USR-002
+TSK-00027,Email: Re: Meeting request,Email,,Completed,2026-08-07,2026-08-07T14:18:48Z,,ACC-0050,Account,CON-0052,USR-015
+TSK-00028,Next steps for your locations,Call,Cold call,Completed,2026-08-07,2026-08-07T15:25:37Z,,ACC-0297,Account,,USR-019
+TSK-00029,Email: Re: Terminal delivery update,Email,,Completed,2026-08-07,2026-08-07T18:21:49Z,,ACC-0122,Account,CON-0165,USR-017
+TSK-00030,Email: Re: Terminal delivery update,Email,,Completed,2026-08-07,2026-08-07T18:54:49Z,,ACC-0122,Account,CON-0165,USR-017
+TSK-00031,Email: Pricing proposal for Mesa Tavern,Email,,Completed,2026-08-07,2026-08-07T19:16:52Z,,ACC-0131,Account,CON-0173,USR-017
+TSK-00032,Next steps for your locations,Call,Follow-up,Completed,2026-08-07,2026-08-07T19:46:13Z,,ACC-0203,Account,,USR-030
+TSK-00033,Email: Contract for review,Email,,Completed,2026-08-08,2026-08-08T19:27:46Z,,ACC-0266,Account,CON-0301,USR-009
+TSK-00034,Email: Re: Contract for review,Email,,Completed,2026-08-08,2026-08-08T19:38:45Z,,ACC-0266,Account,CON-0301,USR-009
+TSK-00035,Email: Re: Contract for review,Email,,Completed,2026-08-08,2026-08-08T22:45:47Z,,ACC-0262,Account,CON-0299,USR-009
+TSK-00036,Email: Re: Contract for review,Email,,Completed,2026-08-08,2026-08-08T23:07:46Z,,ACC-0262,Account,CON-0299,USR-009
+TSK-00037,Email: Re: Menu and POS setup,Email,,Completed,2026-08-09,2026-08-09T07:00:50Z,,ACC-0262,Account,CON-0299,USR-009
+TSK-00038,Email: Intro: sunday x Tidewater Diner,Email,,Completed,2026-08-11,2026-08-11T14:31:49Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00039,Email: Re: Tips payout question,Email,,Completed,2026-08-11,2026-08-11T14:31:54Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00040,Email: RE: Meeting request,Email,,Completed,2026-08-11,2026-08-11T14:54:10Z,,ACC-0050,Account,CON-0052,USR-015
+TSK-00041,Email: Re: Training session for your team,Email,,Completed,2026-08-11,2026-08-11T14:54:27Z,,ACC-0050,Account,CON-0055,USR-015
+TSK-00042,Partnership discussion,Email,Email,Completed,2026-08-11,2026-08-11T23:41:57Z,,ACC-0105,Opportunity,CON-0127,USR-004
+TSK-00043,Staff incentive program,Task,Touchpoint,Completed,2026-08-12,2026-08-11T22:44:49Z,,ACC-0245,Account,,USR-022
+TSK-00044,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-08-12,2026-08-12T16:11:50Z,,ACC-0001,Account,CON-0007,USR-014
+TSK-00045,Email: Pay-at-table demo recap,Email,,Completed,2026-08-12,2026-08-12T16:11:52Z,,ACC-0001,Account,CON-0007,USR-014
+TSK-00046,Email: Re: Staff incentive program,Email,,Completed,2026-08-12,2026-08-12T17:39:51Z,,ACC-0104,Account,CON-0121,USR-014
+TSK-00047,Replied: Pricing proposal for Saffron Kitchen,Email,Email,Completed,2026-08-12,2026-08-12T20:02:33Z,,ACC-0318,Account,CON-0333,USR-019
+TSK-00048,Email: Re: Training session for your team,Email,,Completed,2026-08-12,2026-08-12T20:14:10Z,,ACC-0042,Account,CON-0044,USR-015
+TSK-00049,Partnership discussion,Email,Email,Completed,2026-08-12,2026-08-12T20:20:03Z,,ACC-0318,Account,CON-0333,USR-019
+TSK-00050,Email: Re: Tips payout question,Email,,Completed,2026-08-12,2026-08-12T20:46:49Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00051,Terminal delivery update,Email,Email,Completed,2026-08-12,2026-08-12T21:00:30Z,,ACC-0297,Opportunity,CON-0324,USR-019
+TSK-00052,Loyalty integration,Task,Other,Completed,2026-08-12,2026-08-12T21:35:36Z,,ACC-0213,Account,,USR-030
+TSK-00053,Checking in,Task,Other,Completed,2026-08-12,2026-08-12T21:36:50Z,,ACC-0215,Account,,USR-030
+TSK-00054,Quick question about your POS,Task,Other,Completed,2026-08-12,2026-08-12T21:37:40Z,,ACC-0207,Account,,USR-030
+TSK-00055,Pay-at-table demo recap,Task,Other,Completed,2026-08-12,2026-08-12T21:38:45Z,,ACC-0217,Account,,USR-030
+TSK-00056,Pricing proposal for Ironleaf Social,Task,Other,Completed,2026-08-12,2026-08-12T21:40:33Z,,ACC-0206,Account,,USR-030
+TSK-00057,Meeting request,Task,Other,Completed,2026-08-12,2026-08-12T21:43:12Z,,ACC-0219,Account,,USR-030
+TSK-00058,Intro: sunday x Ironleaf Social,Task,Other,Completed,2026-08-12,2026-08-12T21:47:02Z,,ACC-0211,Account,,USR-030
+TSK-00059,Replied: RE: Pricing proposal for Saffron Kitchen,Email,Email,Completed,2026-08-12,2026-08-12T21:48:01Z,,ACC-0318,Account,CON-0333,USR-018
+TSK-00060,Replied: Re: Pricing proposal for Saffron Kitchen,Email,Email,Completed,2026-08-12,2026-08-12T21:48:05Z,,ACC-0318,Account,CON-0333,USR-019
+TSK-00061,Pricing proposal for Ironleaf Social,Task,Other,Completed,2026-08-12,2026-08-12T21:48:23Z,,ACC-0208,Account,,USR-030
+TSK-00062,Tips payout question,Task,Other,Completed,2026-08-12,2026-08-12T21:49:14Z,,ACC-0216,Account,,USR-030
+TSK-00063,Meeting request,Task,Other,Completed,2026-08-12,2026-08-12T21:50:25Z,,ACC-0210,Account,,USR-030
+TSK-00064,Quick question about your POS,Task,Other,Completed,2026-08-12,2026-08-12T21:52:04Z,,ACC-0220,Account,,USR-030
+TSK-00065,Email: Re: Checking in,Email,,Completed,2026-08-12,2026-08-12T21:52:44Z,,ACC-0290,Account,CON-0318,USR-012
+TSK-00066,Menu and POS setup,Task,Other,Completed,2026-08-12,2026-08-12T21:54:30Z,,ACC-0214,Account,,USR-030
+TSK-00067,Tips payout question,Task,Other,Completed,2026-08-12,2026-08-12T21:56:20Z,,ACC-0218,Account,,USR-030
+TSK-00068,Training session for your team,Task,,Completed,2026-08-12,2026-08-12T22:22:43Z,,ACC-0261,Account,,USR-035
+TSK-00069,Partnership discussion,Email,Email,Completed,2026-08-13,2026-08-12T22:00:02Z,,ACC-0318,Account,CON-0333,USR-019
+TSK-00070,Email: Re: Staff incentive program,Email,,Completed,2026-08-13,2026-08-13T13:27:56Z,,ACC-0104,Account,CON-0121,USR-014
+TSK-00071,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-08-13,2026-08-13T14:12:30Z,,ACC-0027,Account,CON-0024,USR-014
+TSK-00072,Email: Re: Training session for your team,Email,,Completed,2026-08-13,2026-08-13T15:08:06Z,,ACC-0120,Account,CON-0156,USR-017
+TSK-00073,Email: Re: Training session for your team,Email,,Completed,2026-08-13,2026-08-13T15:39:55Z,,ACC-0042,Account,CON-0044,USR-015
+TSK-00074,Email: Re: Training session for your team,Email,,Completed,2026-08-13,2026-08-13T16:14:14Z,,ACC-0120,Account,CON-0156,USR-017
+TSK-00075,Email: Re: Training session for your team,Email,,Completed,2026-08-13,2026-08-13T16:46:57Z,,ACC-0120,Account,CON-0156,USR-017
+TSK-00076,Email: RE: Monthly performance recap - Mesa Eatery,Email,,Completed,2026-08-13,2026-08-13T17:51:55Z,,ACC-0042,Account,CON-0042,USR-015
+TSK-00077,Email: Meeting request,Email,,Completed,2026-08-13,2026-08-13T19:19:45Z,,ACC-0164,Account,CON-0249,USR-021
+TSK-00078,Email: Re: Training session for your team,Email,,Completed,2026-08-13,2026-08-13T20:26:53Z,,ACC-0120,Account,CON-0156,USR-017
+TSK-00079,Onboarding schedule for Mesa Eatery,Task,Touchpoint,Completed,2026-08-13,2026-08-13T20:48:57Z,,ACC-0052,Account,,USR-015
+TSK-00080,Email: Loyalty integration,Email,,Completed,2026-08-13,2026-08-13T22:05:48Z,,ACC-0278,Account,CON-0308,USR-009
+TSK-00081,Email: Re: Loyalty integration,Email,,Completed,2026-08-13,2026-08-13T22:16:50Z,,ACC-0262,Account,CON-0298,USR-009
+TSK-00082,Email: Tips payout question,Email,,Completed,2026-08-13,2026-08-13T23:33:45Z,,ACC-0221,Account,CON-0282,USR-010
+TSK-00083,Email: Re: Training session for your team,Email,,Completed,2026-08-13,2026-08-14T01:22:53Z,,ACC-0043,Account,CON-0047,USR-015
+TSK-00084,Next steps for your locations,Call,Cold call,Completed,2026-08-14,2026-08-13T22:04:36Z,,ACC-0297,Account,,USR-019
+TSK-00085,Pricing proposal for Tidewater Diner,Task,Touchpoint,Completed,2026-08-14,2026-08-13T23:22:11Z,,ACC-0001,Account,,USR-014
+TSK-00086,Staff incentive program,Task,Touchpoint,Completed,2026-08-14,2026-08-14T01:22:36Z,,ACC-0001,Account,,USR-014
+TSK-00087,Quick question about your POS,Task,Touchpoint,Completed,2026-08-14,2026-08-14T01:49:38Z,,ACC-0047,Account,,USR-015
+TSK-00088,Staff incentive program,Task,Touchpoint,Completed,2026-08-14,2026-08-14T02:14:13Z,,ACC-0045,Account,,USR-015
+TSK-00089,Email: Re: Monthly performance recap - Mesa Eatery,Email,,Completed,2026-08-14,2026-08-14T14:12:58Z,,ACC-0042,Account,CON-0042,USR-015
+TSK-00090,Next steps for your locations,Task,Touchpoint,Completed,2026-08-14,2026-08-14T14:25:24Z,,ACC-0279,Account,,USR-009
+TSK-00091,Terminal delivery update,Email,Email,Completed,2026-08-14,2026-08-14T15:22:27Z,,ACC-0297,Opportunity,CON-0324,USR-019
+TSK-00092,Next steps for your locations,Email,Email,Completed,2026-08-14,2026-08-14T15:25:30Z,,ACC-0297,Opportunity,CON-0324,USR-019
+TSK-00093,Replied: Re: Floor plan and table QR codes,Email,Email,Completed,2026-08-14,2026-08-14T15:25:33Z,,ACC-0297,Account,CON-0324,USR-018
+TSK-00094,Pricing proposal for Saffron Kitchen,Email,Email,Completed,2026-08-14,2026-08-14T15:44:03Z,,ACC-0318,Account,CON-0333,USR-018
+TSK-00095,Next steps for your locations,Email,Email,Completed,2026-08-14,2026-08-14T16:07:01Z,,ACC-0297,Opportunity,CON-0324,USR-019
+TSK-00096,Next steps for your locations,Email,Email,Completed,2026-08-14,2026-08-14T16:07:04Z,,ACC-0297,Account,CON-0324,USR-018
+TSK-00097,Email: Re: Checking in,Email,,Completed,2026-08-14,2026-08-14T16:57:48Z,,ACC-0290,Account,CON-0318,USR-012
+TSK-00098,Email: Re: Staff incentive program,Email,,Completed,2026-08-14,2026-08-14T17:08:50Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00099,Email: Loyalty integration,Email,,Completed,2026-08-14,2026-08-14T17:30:43Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00100,Email: Re: Staff incentive program,Email,,Completed,2026-08-14,2026-08-14T17:30:51Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00101,Replied: Re: Pricing proposal for Saffron Kitchen,Email,Email,Completed,2026-08-14,2026-08-14T17:56:01Z,,ACC-0318,Account,CON-0333,USR-018
+TSK-00102,Replied: Re: Pricing proposal for Saffron Kitchen,Email,Email,Completed,2026-08-14,2026-08-14T17:56:03Z,,ACC-0318,Account,CON-0333,USR-019
+TSK-00103,Email: Re: Checking in,Email,,Completed,2026-08-14,2026-08-14T18:03:48Z,,ACC-0290,Account,CON-0318,USR-012
+TSK-00104,Partnership discussion,Email,Email,Completed,2026-08-14,2026-08-14T18:13:46Z,,ACC-0318,Account,CON-0333,USR-018
+TSK-00105,Email: Re: Training session for your team,Email,,Completed,2026-08-14,2026-08-14T18:25:52Z,,ACC-0050,Account,CON-0053,USR-015
+TSK-00106,Email: Re: Loyalty integration,Email,,Completed,2026-08-14,2026-08-14T19:09:43Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00107,Email: Re: Loyalty integration,Email,,Completed,2026-08-14,2026-08-14T19:20:42Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00108,Checking in,Email,Email,Completed,2026-08-14,2026-08-14T19:21:48Z,,ACC-0203,Account,CON-0276,USR-030
+TSK-00109,Intro: sunday x Mesa Eatery,Task,Touchpoint,Completed,2026-08-14,2026-08-14T20:24:42Z,,ACC-0052,Account,,USR-015
+TSK-00110,Email: Checking in,Email,,Completed,2026-08-14,2026-08-14T21:55:44Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00111,Email: Re: Training session for your team,Email,,Completed,2026-08-14,2026-08-14T21:55:52Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00112,Email: Re: Training session for your team,Email,,Completed,2026-08-14,2026-08-14T22:27:49Z,,ACC-0042,Account,CON-0044,USR-015
+TSK-00113,Floor plan and table QR codes,Task,Touchpoint,Completed,2026-08-15,2026-08-14T22:16:26Z,,ACC-0050,Account,,USR-015
+TSK-00114,Email: Re: Partnership discussion,Email,,Completed,2026-08-15,2026-08-16T01:24:41Z,,ACC-0002,Account,CON-0022,USR-014
+TSK-00115,Pricing proposal for Mesa Eatery,Task,Touchpoint,Completed,2026-08-16,2026-08-16T12:20:27Z,,ACC-0046,Account,,USR-015
+TSK-00116,Email: Re: Training session for your team,Email,,Completed,2026-08-16,2026-08-17T00:08:43Z,,ACC-0001,Account,CON-0007,USR-014
+TSK-00117,Floor plan and table QR codes,Task,Automated Log,Completed,2026-08-17,2026-08-17T02:22:37Z,,ACC-0149,Account,CON-0248,USR-003
+TSK-00118,Training session for your team,Task,Automated Log,Completed,2026-08-17,2026-08-17T04:34:40Z,,ACC-0025,Account,CON-0006,USR-003
+TSK-00119,Floor plan and table QR codes,Task,Automated Log,Completed,2026-08-17,2026-08-17T04:34:48Z,,ACC-0025,Account,CON-0006,USR-003
+TSK-00120,Email: FW: Rollout to additional locations,Email,,Completed,2026-08-17,2026-08-17T14:22:48Z,,ACC-0042,Account,CON-0031,USR-015
+TSK-00121,Email: FW: Meeting request,Email,,Completed,2026-08-17,2026-08-17T14:22:53Z,,ACC-0042,Account,CON-0031,USR-015
+TSK-00122,Email: RE: Loyalty integration,Email,,Completed,2026-08-17,2026-08-17T14:22:57Z,,ACC-0042,Account,CON-0031,USR-015
+TSK-00123,Email: FW: Loyalty integration,Email,,Completed,2026-08-17,2026-08-17T14:23:02Z,,ACC-0042,Account,CON-0031,USR-015
+TSK-00124,Terminal delivery update,Email,Email,Completed,2026-08-17,2026-08-17T14:36:28Z,,ACC-0297,Opportunity,CON-0324,USR-019
+TSK-00125,Email: Re: Floor plan and table QR codes,Email,,Completed,2026-08-17,2026-08-17T14:44:24Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00126,Email: Re: Loyalty integration,Email,,Completed,2026-08-17,2026-08-17T15:27:48Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00127,Email: Re: Training session for your team,Email,,Completed,2026-08-17,2026-08-17T15:38:44Z,,ACC-0001,Account,CON-0007,USR-014
+TSK-00128,Email: Re: Training session for your team,Email,,Completed,2026-08-17,2026-08-17T16:00:45Z,,ACC-0001,Account,CON-0007,USR-014
+TSK-00129,Email: Re: Partnership discussion,Email,,Completed,2026-08-17,2026-08-17T16:00:50Z,,ACC-0001,Account,CON-0007,USR-014
+TSK-00130,Email: Re: Training session for your team,Email,,Completed,2026-08-17,2026-08-17T16:22:41Z,,ACC-0001,Account,CON-0007,USR-014
+TSK-00131,Email: Re: Floor plan and table QR codes,Email,,Completed,2026-08-17,2026-08-17T16:44:47Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00132,Next steps for your locations,Email,Email,Completed,2026-08-17,2026-08-17T16:50:38Z,,ACC-0297,Account,CON-0324,USR-018
+TSK-00133,Next steps for your locations,Email,Email,Completed,2026-08-17,2026-08-17T16:50:41Z,,ACC-0297,Opportunity,CON-0324,USR-019
+TSK-00134,Email: Re: Training session for your team,Email,,Completed,2026-08-17,2026-08-17T16:55:41Z,,ACC-0001,Account,CON-0007,USR-014
+TSK-00135,Email: Re: Training session for your team,Email,,Completed,2026-08-17,2026-08-17T17:08:02Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00136,Email: Re: FW: Meeting request,Email,,Completed,2026-08-17,2026-08-17T18:13:45Z,,ACC-0042,Account,CON-0031,USR-015
+TSK-00137,Email: Re: FW: Meeting request,Email,,Completed,2026-08-17,2026-08-17T18:13:50Z,,ACC-0042,Account,CON-0031,USR-010
+TSK-00138,Email: Fwd: Monthly performance recap - Olive Burger Co.,Email,,Completed,2026-08-17,2026-08-17T18:13:51Z,,ACC-0083,Account,CON-0105,USR-017
+TSK-00139,Email: Re: FW: Rollout to additional locations,Email,,Completed,2026-08-17,2026-08-17T18:24:53Z,,ACC-0042,Account,CON-0031,USR-015
+TSK-00140,Email: Re: FW: Rollout to additional locations,Email,,Completed,2026-08-17,2026-08-17T18:35:53Z,,ACC-0042,Account,CON-0031,USR-015
+TSK-00141,Intro: sunday x Cinder Brasserie,Task,Touchpoint,Completed,2026-08-17,2026-08-17T18:35:53Z,,ACC-0278,Account,,USR-009
+TSK-00142,Email: RE: FW: Rollout to additional locations,Email,,Completed,2026-08-17,2026-08-17T18:35:58Z,,ACC-0042,Account,CON-0031,USR-015
+TSK-00143,Email: RE: FW: Rollout to additional locations,Email,,Completed,2026-08-17,2026-08-17T18:47:13Z,,ACC-0042,Account,CON-0031,USR-015
+TSK-00144,Terminal delivery update,Email,Email,Completed,2026-08-17,2026-08-17T21:39:10Z,,ACC-0297,Opportunity,CON-0324,USR-019
+TSK-00145,Email: Re: Floor plan and table QR codes,Email,,Completed,2026-08-17,2026-08-17T22:26:15Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00146,Next steps for your locations,Call,Cold call,Completed,2026-08-18,2026-08-18T01:14:04Z,,ACC-0309,Account,,USR-019
+TSK-00147,Onboarding schedule for Cinder Brasserie,Task,,Completed,2026-08-18,2026-08-18T12:48:27Z,,ACC-0280,Account,,USR-020
+TSK-00148,Email: Re: Staff incentive program,Email,,Completed,2026-08-18,2026-08-18T13:02:56Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00149,Email: Re: Loyalty integration,Email,,Completed,2026-08-18,2026-08-18T15:14:50Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00150,Email: Pay-at-table demo recap,Email,,Completed,2026-08-18,2026-08-18T17:04:54Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00151,Email: Intro: sunday x Mesa Eatery,Email,,Completed,2026-08-18,2026-08-18T17:26:46Z,,ACC-0042,Account,CON-0031,USR-015
+TSK-00152,Checking in,Task,,Completed,2026-08-18,2026-08-18T19:40:38Z,,ACC-0147,Account,,USR-020
+TSK-00153,Quick question about your POS,Task,,Completed,2026-08-18,2026-08-18T19:40:52Z,,ACC-0147,Account,,USR-020
+TSK-00154,Email: Re: Training session for your team,Email,,Completed,2026-08-18,2026-08-19T02:48:52Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00155,Email: Re: Training session for your team,Email,,Completed,2026-08-19,2026-08-19T17:00:20Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00156,Email: Re: Training session for your team,Email,,Completed,2026-08-19,2026-08-19T17:10:57Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00157,Checking in,Task,,Completed,2026-08-19,2026-08-19T17:28:41Z,,ACC-0267,Account,,USR-020
+TSK-00158,Replied: RE: Pricing proposal for Wildrye Brasserie,Email,Email,Completed,2026-08-19,2026-08-19T17:31:03Z,,ACC-0173,Account,CON-0259,USR-031
+TSK-00159,Replied: RE: Pricing proposal for Wildrye Brasserie,Email,Email,Completed,2026-08-19,2026-08-19T17:41:34Z,,ACC-0173,Account,CON-0259,USR-031
+TSK-00160,Email: Re: Terminal delivery update,Email,,Completed,2026-08-19,2026-08-19T17:44:01Z,,ACC-0122,Account,CON-0165,USR-017
+TSK-00161,Email: Re: Training session for your team,Email,,Completed,2026-08-19,2026-08-19T19:56:01Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00162,Email: Re: Training session for your team,Email,,Completed,2026-08-19,2026-08-19T22:18:58Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00163,Email: Re: Loyalty integration,Email,,Completed,2026-08-19,2026-08-20T03:48:46Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00164,Terminal delivery update,Task,Touchpoint,Completed,2026-08-20,2026-08-19T23:12:40Z,,ACC-0263,Account,,USR-009
+TSK-00165,Email: Fwd: Next steps for your locations,Email,,Completed,2026-08-20,2026-08-20T08:28:44Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00166,Email: Re: Intro: sunday x Mesa Eatery,Email,,Completed,2026-08-20,2026-08-20T13:15:01Z,,ACC-0042,Account,CON-0031,USR-015
+TSK-00167,Email: Re: Training session for your team,Email,,Completed,2026-08-20,2026-08-20T16:00:01Z,,ACC-0122,Account,CON-0165,USR-017
+TSK-00168,Email: Re: Terminal delivery update,Email,,Completed,2026-08-20,2026-08-20T16:12:44Z,,ACC-0122,Account,CON-0165,USR-017
+TSK-00169,Email: RE: Intro: sunday x Mesa Eatery,Email,,Completed,2026-08-20,2026-08-20T16:34:44Z,,ACC-0042,Account,CON-0031,USR-015
+TSK-00170,Email: Re: Loyalty integration,Email,,Completed,2026-08-20,2026-08-20T17:06:04Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00171,Email: Floor plan and table QR codes,Email,,Completed,2026-08-20,2026-08-20T17:51:45Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00172,Email: Menu and POS setup,Email,,Completed,2026-08-20,2026-08-20T19:50:39Z,,ACC-0093,Account,CON-0118,USR-014
+TSK-00173,Checking in,Task,Touchpoint,Completed,2026-08-20,2026-08-20T20:22:56Z,,ACC-0077,Account,,USR-026
+TSK-00174,Email: Re: Training session for your team,Email,,Completed,2026-08-20,2026-08-20T20:25:50Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00175,Email: Re: Menu and POS setup,Email,,Completed,2026-08-20,2026-08-20T21:18:39Z,,ACC-0093,Account,CON-0118,USR-014
+TSK-00176,Email: Re: Training session for your team,Email,,Completed,2026-08-20,2026-08-20T21:31:49Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00177,Email: Re: Menu and POS setup,Email,,Completed,2026-08-20,2026-08-21T02:04:40Z,,ACC-0093,Account,CON-0118,USR-014
+TSK-00178,Quick question about your POS,Task,Touchpoint,Completed,2026-08-21,2026-08-21T13:54:09Z,,ACC-0059,Account,,USR-006
+TSK-00179,Menu and POS setup,Task,Touchpoint,Completed,2026-08-21,2026-08-21T14:07:45Z,,ACC-0078,Account,,USR-026
+TSK-00180,Monthly performance recap - Quarry Kitchen,Task,Touchpoint,Completed,2026-08-21,2026-08-21T14:58:36Z,,ACC-0194,Account,,USR-006
+TSK-00181,Checking in,Task,Touchpoint,Completed,2026-08-21,2026-08-21T15:14:22Z,,ACC-0120,Account,,USR-017
+TSK-00182,Checking in,Task,Touchpoint,Completed,2026-08-21,2026-08-21T16:15:20Z,,ACC-0149,Account,,USR-006
+TSK-00183,Email: Re: Training session for your team,Email,,Completed,2026-08-21,2026-08-21T18:03:56Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00184,Email: Re: Training session for your team,Email,,Completed,2026-08-21,2026-08-21T18:48:07Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00185,Email: Re: Training session for your team,Email,,Completed,2026-08-21,2026-08-21T18:48:19Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00186,Email: Re: Loyalty integration,Email,,Completed,2026-08-21,2026-08-21T19:28:40Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00187,Email: Re: Tips payout question,Email,,Completed,2026-08-21,2026-08-21T19:39:42Z,,ACC-0221,Account,CON-0282,USR-010
+TSK-00188,Email: Menu and POS setup,Email,,Completed,2026-08-21,2026-08-22T03:46:44Z,,ACC-0266,Account,CON-0301,USR-009
+TSK-00189,Menu and POS setup,Task,Touchpoint,Completed,2026-08-22,2026-08-21T23:24:10Z,,ACC-0043,Account,CON-0047,USR-015
+TSK-00190,Following up on our call,Task,Automated Log,Completed,2026-08-23,2026-08-23T20:44:25Z,,ACC-0115,Account,CON-0134,USR-003
+TSK-00191,Pay-at-table demo recap,Task,Touchpoint,Completed,2026-08-24,2026-08-24T16:00:40Z,,ACC-0179,Account,,USR-006
+TSK-00192,Staff incentive program,Email,Email,Completed,2026-08-24,2026-08-24T17:19:56Z,,ACC-0221,Opportunity,CON-0283,USR-004
+TSK-00193,Email: Re: Tips payout question,Email,,Completed,2026-08-24,2026-08-24T17:27:57Z,,ACC-0221,Account,CON-0282,USR-010
+TSK-00194,Replied: Re: Tips payout question,Email,Email,Completed,2026-08-24,2026-08-24T18:22:32Z,,ACC-0221,Opportunity,CON-0282,USR-004
+TSK-00195,Email: Re: Tips payout question,Email,,Completed,2026-08-24,2026-08-24T18:22:45Z,,ACC-0221,Account,CON-0282,USR-010
+TSK-00196,Email: Menu and POS setup,Email,,Completed,2026-08-24,2026-08-24T20:02:50Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00197,Email: Re: Training session for your team,Email,,Completed,2026-08-24,2026-08-24T20:03:05Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00198,Email: Re: Menu and POS setup,Email,,Completed,2026-08-24,2026-08-24T20:35:51Z,,ACC-0266,Account,CON-0301,USR-009
+TSK-00199,Email: Re: Floor plan and table QR codes,Email,,Completed,2026-08-24,2026-08-24T22:36:46Z,,ACC-0120,Account,CON-0139,USR-017
+TSK-00200,Email: Meeting request,Email,,Completed,2026-08-24,2026-08-25T03:00:53Z,,ACC-0120,Account,CON-0161,USR-017
+TSK-00201,Pricing proposal for Quarry Kitchen,Task,Touchpoint,Completed,2026-08-25,2026-08-24T23:58:19Z,,ACC-0198,Account,,USR-006
+TSK-00202,Checking in,Task,Touchpoint,Completed,2026-08-25,2026-08-25T00:05:14Z,,ACC-0196,Account,,USR-006
+TSK-00203,Pay-at-table demo recap,Task,Touchpoint,Completed,2026-08-25,2026-08-25T00:13:45Z,,ACC-0193,Account,,USR-006
+TSK-00204,Email: Re: Checking in,Email,,Completed,2026-08-25,2026-08-25T15:27:47Z,,ACC-0105,Account,CON-0125,USR-010
+TSK-00205,Email: Re: Checking in,Email,,Completed,2026-08-25,2026-08-25T15:27:50Z,,ACC-0105,Account,CON-0125,USR-008
+TSK-00206,Replied: Re: Checking in,Email,Email,Completed,2026-08-25,2026-08-25T15:28:01Z,,ACC-0108,Account,CON-0131,USR-004
+TSK-00207,Partnership discussion,Email,Email,Completed,2026-08-25,2026-08-25T15:52:12Z,,ACC-0108,Account,CON-0131,USR-004
+TSK-00208,Email: Re: Checking in,Email,,Completed,2026-08-25,2026-08-25T16:01:00Z,,ACC-0108,Account,CON-0131,USR-010
+TSK-00209,Email: Re: Checking in,Email,,Completed,2026-08-25,2026-08-25T16:01:08Z,,ACC-0108,Account,CON-0131,USR-008
+TSK-00210,Email: Re: Meeting request,Email,,Completed,2026-08-25,2026-08-25T17:40:46Z,,ACC-0120,Account,CON-0161,USR-017
+TSK-00211,Email: Re: Meeting request,Email,,Completed,2026-08-25,2026-08-25T17:40:50Z,,ACC-0120,Account,CON-0161,USR-017
+TSK-00212,Email: Re: Meeting request,Email,,Completed,2026-08-25,2026-08-25T17:40:53Z,,ACC-0120,Account,CON-0161,USR-017
+TSK-00213,Email: Re: Meeting request,Email,,Completed,2026-08-25,2026-08-25T18:13:46Z,,ACC-0120,Account,CON-0161,USR-017
+TSK-00214,Email: Re: Staff incentive program,Email,,Completed,2026-08-25,2026-08-25T18:43:45Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00215,Partnership discussion,Email,Email,Completed,2026-08-25,2026-08-25T18:48:56Z,,ACC-0318,Account,CON-0333,USR-019
+TSK-00216,Email: Re: Staff incentive program,Email,,Completed,2026-08-25,2026-08-25T19:05:46Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00217,Email: Re: Staff incentive program,Email,,Completed,2026-08-25,2026-08-25T19:07:50Z,,ACC-0001,Account,CON-0008,USR-010
+TSK-00218,Email: Re: Staff incentive program,Email,,Completed,2026-08-25,2026-08-25T19:16:41Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00219,Email: Re: Staff incentive program,Email,,Completed,2026-08-25,2026-08-25T19:18:52Z,,ACC-0001,Account,CON-0008,USR-010
+TSK-00220,Email: Re: Staff incentive program,Email,,Completed,2026-08-25,2026-08-25T19:27:43Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00221,Email: Re: Staff incentive program,Email,,Completed,2026-08-25,2026-08-25T19:29:46Z,,ACC-0001,Account,CON-0008,USR-010
+TSK-00222,Email: Re: Meeting request,Email,,Completed,2026-08-25,2026-08-25T20:14:46Z,,ACC-0120,Account,CON-0161,USR-017
+TSK-00223,Email: Re: Floor plan and table QR codes,Email,,Completed,2026-08-25,2026-08-25T21:42:54Z,,ACC-0120,Account,CON-0139,USR-017
+TSK-00224,Email: Re: Staff incentive program,Email,,Completed,2026-08-26,2026-08-26T18:01:03Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00225,Email: Re: Staff incentive program,Email,,Completed,2026-08-26,2026-08-26T18:01:51Z,,ACC-0001,Account,CON-0008,USR-010
+TSK-00226,Email: Re: Pricing proposal for Wildrye Brasserie,Email,,Completed,2026-08-26,2026-08-26T19:18:46Z,,ACC-0173,Account,CON-0259,USR-008
+TSK-00227,Email: Training session for your team,Email,,Completed,2026-08-26,2026-08-26T20:56:41Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00228,Email: Re: Staff incentive program,Email,,Completed,2026-08-26,2026-08-26T21:29:56Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00229,Email: Re: Next steps for your locations,Email,,Completed,2026-08-27,2026-08-27T06:50:41Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00230,Email: Checking in,Email,,Completed,2026-08-27,2026-08-27T14:43:43Z,,ACC-0308,Account,CON-0331,USR-027
+TSK-00231,Intro: sunday x Ironleaf Trattoria,Task,Touchpoint,Completed,2026-08-27,2026-08-27T15:00:25Z,,ACC-0306,Account,,USR-027
+TSK-00232,Email: Re: Staff incentive program,Email,,Completed,2026-08-27,2026-08-27T15:16:57Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00233,Replied: Re: Checking in,Email,Email,Completed,2026-08-27,2026-08-27T15:49:31Z,,ACC-0308,Account,CON-0330,USR-019
+TSK-00234,Email: Re: Checking in,Email,,Completed,2026-08-27,2026-08-27T15:49:40Z,,ACC-0308,Account,CON-0330,USR-027
+TSK-00235,Email: Re: Checking in,Email,,Completed,2026-08-27,2026-08-27T16:22:42Z,,ACC-0308,Account,CON-0330,USR-027
+TSK-00236,Email: Re: Next steps for your locations,Email,,Completed,2026-08-27,2026-08-27T16:22:46Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00237,Email: Re: Next steps for your locations,Email,,Completed,2026-08-27,2026-08-27T16:55:40Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00238,Email: Re: Next steps for your locations,Email,,Completed,2026-08-27,2026-08-27T17:39:41Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00239,Monthly performance recap - Mesa Eatery,Task,Touchpoint,Completed,2026-08-27,2026-08-27T17:55:33Z,,ACC-0045,Account,,USR-015
+TSK-00240,Email: Re: Staff incentive program,Email,,Completed,2026-08-27,2026-08-27T20:02:53Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00241,Loyalty integration,Task,Other,Completed,2026-08-27,2026-08-27T21:43:30Z,,ACC-0213,Account,,USR-030
+TSK-00242,Meeting request,Call,Follow-up,Completed,2026-08-27,2026-08-28T04:08:38Z,,ACC-0114,Account,,USR-031
+TSK-00243,Terminal delivery update,Task,Touchpoint,Completed,2026-08-28,2026-08-27T22:07:56Z,,ACC-0306,Account,,USR-027
+TSK-00244,Email: Pay-at-table demo recap,Email,,Completed,2026-08-28,2026-08-28T11:37:43Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00245,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-08-28,2026-08-28T13:05:49Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00246,Pay-at-table demo recap,Task,Touchpoint,Completed,2026-08-28,2026-08-28T14:24:56Z,,ACC-0190,Account,,USR-006
+TSK-00247,Next steps for your locations,Task,Touchpoint,Completed,2026-08-28,2026-08-28T14:38:49Z,,ACC-0192,Account,,USR-006
+TSK-00248,Monthly performance recap - Quarry Kitchen,Task,Touchpoint,Completed,2026-08-28,2026-08-28T14:51:47Z,,ACC-0200,Account,,USR-006
+TSK-00249,Meeting request,Task,Touchpoint,Completed,2026-08-28,2026-08-28T15:01:11Z,,ACC-0178,Account,,USR-006
+TSK-00250,Menu and POS setup,Task,Touchpoint,Completed,2026-08-28,2026-08-28T15:09:02Z,,ACC-0185,Account,,USR-006
+TSK-00251,Checking in,Task,Touchpoint,Completed,2026-08-28,2026-08-28T15:17:56Z,,ACC-0183,Account,,USR-006
+TSK-00252,Pricing proposal for Quarry Kitchen,Task,Touchpoint,Completed,2026-08-28,2026-08-28T15:32:11Z,,ACC-0195,Account,,USR-006
+TSK-00253,Staff incentive program,Task,Touchpoint,Completed,2026-08-28,2026-08-28T15:45:32Z,,ACC-0187,Account,,USR-006
+TSK-00254,Partnership discussion,Task,Touchpoint,Completed,2026-08-28,2026-08-28T15:54:07Z,,ACC-0197,Account,,USR-006
+TSK-00255,Floor plan and table QR codes,Task,Touchpoint,Completed,2026-08-28,2026-08-28T16:07:13Z,,ACC-0092,Account,,USR-014
+TSK-00256,Next steps for your locations,Call,Cold call,Completed,2026-08-28,2026-08-28T16:58:19Z,,ACC-0297,Account,,USR-019
+TSK-00257,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-08-28,2026-08-28T19:19:48Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00258,Email: Re: Tips payout question,Email,,Completed,2026-08-28,2026-08-28T20:03:43Z,,ACC-0221,Account,CON-0282,USR-027
+TSK-00259,Pay-at-table demo recap,Email,Email,Completed,2026-08-28,2026-08-28T20:25:14Z,,ACC-0318,Account,CON-0333,USR-018
+TSK-00260,Replied: Re: Pricing proposal for Saffron Kitchen,Email,Email,Completed,2026-08-28,2026-08-28T20:45:31Z,,ACC-0318,Account,CON-0333,USR-018
+TSK-00261,Replied: Re: Pricing proposal for Saffron Kitchen,Email,Email,Completed,2026-08-28,2026-08-28T20:45:34Z,,ACC-0318,Account,CON-0333,USR-019
+TSK-00262,Meeting request,Task,Touchpoint,Completed,2026-08-28,2026-08-28T21:39:50Z,,ACC-0081,Account,,USR-026
+TSK-00263,Next steps for your locations,Task,Touchpoint,Completed,2026-08-28,2026-08-28T21:56:36Z,,ACC-0092,Account,,USR-014
+TSK-00264,Intro: sunday x Wildrye Brasserie,Task,Snooze,In Progress,2026-08-29,2025-12-23T19:19:36Z,,ACC-0170,Account,,USR-007
+TSK-00265,Email: Re: Quick question about your POS,Email,,Completed,2026-08-29,2026-09-30T08:33:06Z,,ACC-0116,Account,CON-0135,USR-027
+TSK-00266,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-08-31,2026-08-31T15:21:01Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00267,Terminal delivery update,Email,Email,Completed,2026-08-31,2026-08-31T16:28:06Z,,ACC-0297,Opportunity,CON-0324,USR-019
+TSK-00268,Email: Re: Floor plan and table QR codes,Email,,Completed,2026-08-31,2026-08-31T16:37:42Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00269,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-08-31,2026-08-31T16:48:47Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00270,Partnership discussion,Email,Email,Completed,2026-08-31,2026-08-31T17:18:27Z,,ACC-0290,Account,CON-0317,USR-004
+TSK-00271,Email: Re: Floor plan and table QR codes,Email,,Completed,2026-08-31,2026-08-31T17:22:48Z,,ACC-0120,Account,CON-0139,USR-017
+TSK-00272,Email: Menu and POS setup,Email,,Completed,2026-08-31,2026-08-31T17:43:43Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00273,Following up on our call,Task,Touchpoint,Completed,2026-08-31,2026-08-31T20:02:46Z,,ACC-0069,Account,,USR-006
+TSK-00274,Email: Re: Floor plan and table QR codes,Email,,Completed,2026-08-31,2026-08-31T20:18:52Z,,ACC-0120,Account,CON-0139,USR-017
+TSK-00275,Email: Re: Floor plan and table QR codes,Email,,Completed,2026-08-31,2026-08-31T20:29:51Z,,ACC-0120,Account,CON-0139,USR-017
+TSK-00276,Email: Tips payout question,Email,,Completed,2026-08-31,2026-08-31T21:45:41Z,,ACC-0108,Account,CON-0131,USR-027
+TSK-00277,Loyalty integration,Task,Touchpoint,Completed,2026-08-31,2026-08-31T21:54:09Z,,ACC-0097,Account,,USR-014
+TSK-00278,Email: Tips payout question,Email,,Completed,2026-08-31,2026-09-01T01:59:51Z,,ACC-0121,Account,CON-0164,USR-017
+TSK-00279,Partnership discussion,Email,Email,Completed,2026-09-01,2026-09-01T12:02:30Z,,ACC-0318,Account,CON-0333,USR-019
+TSK-00280,Email: Rollout to additional locations,Email,,Completed,2026-09-01,2026-09-01T15:10:53Z,,ACC-0095,Account,CON-0120,USR-014
+TSK-00281,Email: Re: Tips payout question,Email,,Completed,2026-09-01,2026-09-01T15:23:15Z,,ACC-0121,Account,CON-0164,USR-017
+TSK-00282,Email: Terminal delivery update,Email,,Completed,2026-09-01,2026-09-01T16:06:10Z,,ACC-0093,Account,CON-0117,USR-014
+TSK-00283,Email: Re: Terminal delivery update,Email,,Completed,2026-09-01,2026-09-01T16:16:43Z,,ACC-0093,Account,CON-0117,USR-014
+TSK-00284,Staff incentive program,Email,Email,Completed,2026-09-01,2026-09-01T16:22:04Z,,ACC-0093,Account,CON-0117,USR-002
+TSK-00285,Email: Re: Tips payout question,Email,,Completed,2026-09-01,2026-09-01T17:46:11Z,,ACC-0121,Account,CON-0164,USR-017
+TSK-00286,Email: Terminal delivery update,Email,,Completed,2026-09-01,2026-09-01T19:33:42Z,,ACC-0001,Account,CON-0007,USR-014
+TSK-00287,Email: Training session for your team,Email,,Completed,2026-09-02,2026-09-02T15:33:56Z,,ACC-0042,Account,CON-0031,USR-015
+TSK-00288,Contract for review,Task,Touchpoint,Completed,2026-09-02,2026-09-02T18:39:58Z,,ACC-0167,Account,,USR-006
+TSK-00289,Email: Following up on our call,Email,,Completed,2026-09-02,2026-09-02T20:08:41Z,,ACC-0092,Account,CON-0116,USR-014
+TSK-00290,Email: Re: Following up on our call,Email,,Completed,2026-09-02,2026-09-02T21:14:46Z,,ACC-0092,Account,CON-0116,USR-014
+TSK-00291,Intro: sunday x Mesa Eatery,Task,Touchpoint,Completed,2026-09-02,2026-09-02T21:32:35Z,,ACC-0054,Account,,USR-015
+TSK-00292,Email: Terminal delivery update,Email,,Completed,2026-09-03,2026-09-03T15:11:59Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00293,Email: Staff incentive program,Email,,Completed,2026-09-03,2026-09-03T15:13:51Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00294,Email: Pay-at-table demo recap,Email,,Completed,2026-09-03,2026-09-03T15:13:56Z,,ACC-0122,Account,CON-0167,USR-017
+TSK-00295,Staff incentive program,Email,Email,Completed,2026-09-03,2026-09-03T16:30:45Z,,ACC-0221,Opportunity,CON-0282,USR-004
+TSK-00296,Email: Re: Menu and POS setup,Email,,Completed,2026-09-03,2026-09-03T16:39:38Z,,ACC-0221,Account,CON-0282,USR-027
+TSK-00297,Email: Re: Staff incentive program,Email,,Completed,2026-09-03,2026-09-03T18:42:51Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00298,Email: Training session for your team,Email,,Completed,2026-09-03,2026-09-03T19:05:03Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00299,Email: Re: Staff incentive program,Email,,Completed,2026-09-03,2026-09-03T19:05:11Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00300,Email: Re: Staff incentive program,Email,,Completed,2026-09-03,2026-09-03T19:05:15Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00301,Checking in,Task,Other,Completed,2026-09-03,2026-09-03T22:51:44Z,,ACC-0212,Account,,USR-037
+TSK-00302,Loyalty integration,Task,Other,Completed,2026-09-04,2026-09-04T01:24:01Z,,ACC-0213,Account,,USR-030
+TSK-00303,Tips payout question,Task,Other,Completed,2026-09-04,2026-09-04T01:24:23Z,,ACC-0216,Account,,USR-030
+TSK-00304,Menu and POS setup,Task,Other,Completed,2026-09-04,2026-09-04T01:24:46Z,,ACC-0214,Account,,USR-030
+TSK-00305,Meeting request,Task,Other,Completed,2026-09-04,2026-09-04T01:29:48Z,,ACC-0210,Account,,USR-030
+TSK-00306,Checking in,Task,Other,Completed,2026-09-04,2026-09-04T01:30:09Z,,ACC-0215,Account,,USR-030
+TSK-00307,Quick question about your POS,Task,Other,Completed,2026-09-04,2026-09-04T01:38:26Z,,ACC-0207,Account,,USR-030
+TSK-00308,Meeting request,Task,Other,Completed,2026-09-04,2026-09-04T01:39:02Z,,ACC-0219,Account,,USR-030
+TSK-00309,Pricing proposal for Ironleaf Social,Task,Other,Completed,2026-09-04,2026-09-04T01:39:35Z,,ACC-0206,Account,,USR-030
+TSK-00310,Intro: sunday x Ironleaf Social,Task,Other,Completed,2026-09-04,2026-09-04T01:40:14Z,,ACC-0211,Account,,USR-030
+TSK-00311,Pricing proposal for Ironleaf Social,Task,Other,Completed,2026-09-04,2026-09-04T01:40:37Z,,ACC-0208,Account,,USR-030
+TSK-00312,Pay-at-table demo recap,Task,Other,Completed,2026-09-04,2026-09-04T01:42:32Z,,ACC-0217,Account,,USR-030
+TSK-00313,Tips payout question,Task,Other,Completed,2026-09-04,2026-09-04T01:44:56Z,,ACC-0218,Account,,USR-030
+TSK-00314,Quick question about your POS,Task,Other,Completed,2026-09-04,2026-09-04T01:45:13Z,,ACC-0220,Account,,USR-030
+TSK-00315,Email: Re: Tips payout question,Email,,Completed,2026-09-04,2026-09-04T12:38:51Z,,ACC-0221,Account,CON-0282,USR-010
+TSK-00316,Email: Re: Tips payout question,Email,,Completed,2026-09-04,2026-09-04T13:44:58Z,,ACC-0221,Account,CON-0282,USR-010
+TSK-00317,Replied: Re: Tips payout question,Email,Email,Completed,2026-09-04,2026-09-04T13:49:00Z,,ACC-0221,Opportunity,CON-0283,USR-004
+TSK-00318,Next steps for your locations,Call,Cold call,Completed,2026-09-04,2026-09-04T14:11:02Z,,ACC-0310,Account,,USR-019
+TSK-00319,Next steps for your locations,Call,Cold call,Completed,2026-09-04,2026-09-04T14:11:23Z,,ACC-0310,Account,,USR-019
+TSK-00320,Next steps for your locations,Call,Cold call,Completed,2026-09-04,2026-09-04T14:14:46Z,,ACC-0297,Account,,USR-019
+TSK-00321,Next steps for your locations,Call,Cold call,Completed,2026-09-04,2026-09-04T14:15:16Z,,ACC-0297,Account,,USR-019
+TSK-00322,Training session for your team,Email,Email,Completed,2026-09-04,2026-09-04T16:07:36Z,,ACC-0203,Account,CON-0277,USR-030
+TSK-00323,Next steps for your locations,Email,Email,Completed,2026-09-04,2026-09-04T17:26:03Z,,ACC-0203,Account,CON-0277,USR-029
+TSK-00324,Email: Re: Tips payout question,Email,,Completed,2026-09-04,2026-09-04T20:31:51Z,,ACC-0221,Account,CON-0283,USR-010
+TSK-00325,Contract for review,Task,Touchpoint,Completed,2026-09-04,2026-09-04T20:37:19Z,,ACC-0087,Account,,USR-026
+TSK-00326,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-09-04,2026-09-04T21:48:45Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00327,Training session for your team,Task,Touchpoint,Completed,2026-09-04,2026-09-04T21:51:23Z,,ACC-0001,Account,,USR-014
+TSK-00328,Email: Re: Terminal delivery update,Email,,Completed,2026-09-04,2026-09-04T22:32:46Z,,ACC-0221,Account,CON-0283,USR-010
+TSK-00329,Email: Re: Terminal delivery update,Email,,Completed,2026-09-06,2026-09-06T14:09:09Z,,ACC-0221,Account,CON-0283,USR-010
+TSK-00330,Email: Loyalty integration,Email,,Completed,2026-09-06,2026-09-06T16:31:41Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00331,Menu and POS setup,Task,Touchpoint,Completed,2026-09-07,2026-09-07T02:14:03Z,,ACC-0151,Account,,USR-006
+TSK-00332,Next steps for your locations,Call,Follow-up,Completed,2026-09-07,2026-09-07T18:45:49Z,,ACC-0203,Account,CON-0277,USR-030
+TSK-00333,Meeting request,Call,Cold call,Completed,2026-09-07,2026-09-07T19:51:40Z,,ACC-0311,Account,,USR-031
+TSK-00334,Next steps for your locations,Call,Cold call,Completed,2026-09-07,2026-09-07T19:51:57Z,,ACC-0311,Account,,USR-031
+TSK-00335,Email: Training session for your team,Email,,Completed,2026-09-07,2026-09-07T20:24:46Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00336,Email: Re: Training session for your team,Email,,Completed,2026-09-07,2026-09-07T20:57:52Z,,ACC-0042,Account,CON-0031,USR-015
+TSK-00337,Email: Menu and POS setup,Email,,Completed,2026-09-07,2026-09-07T21:30:48Z,,ACC-0105,Account,CON-0129,USR-008
+TSK-00338,Email: Re: Loyalty integration,Email,,Completed,2026-09-07,2026-09-07T23:42:44Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00339,Email: Re: Loyalty integration,Email,,Completed,2026-09-07,2026-09-08T00:04:53Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00340,Email: Re: Training session for your team,Email,,Completed,2026-09-07,2026-09-08T00:48:49Z,,ACC-0145,Account,CON-0246,USR-021
+TSK-00341,Email: Tips payout question,Email,,Completed,2026-09-08,2026-09-08T14:22:58Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00342,Email: Re: Staff incentive program,Email,,Completed,2026-09-08,2026-09-08T16:34:53Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00343,Email: Re: Staff incentive program,Email,,Completed,2026-09-08,2026-09-08T16:35:57Z,,ACC-0001,Account,CON-0008,USR-010
+TSK-00344,Email: Re: Staff incentive program,Email,,Completed,2026-09-08,2026-09-08T16:56:51Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00345,Email: Re: Staff incentive program,Email,,Completed,2026-09-08,2026-09-08T16:58:01Z,,ACC-0001,Account,CON-0008,USR-010
+TSK-00346,Meeting request,Task,Other,Completed,2026-09-08,2026-09-08T19:53:14Z,,ACC-0209,Account,,USR-030
+TSK-00347,Floor plan and table QR codes,Task,Touchpoint,Completed,2026-09-08,2026-09-08T19:53:37Z,,ACC-0229,Account,,USR-022
+TSK-00348,Email: Re: Menu and POS setup,Email,,Completed,2026-09-08,2026-09-08T20:03:59Z,,ACC-0105,Account,CON-0129,USR-008
+TSK-00349,Email: Re: Menu and POS setup,Email,,Completed,2026-09-08,2026-09-08T20:36:49Z,,ACC-0105,Account,CON-0129,USR-008
+TSK-00350,Email: Re: Menu and POS setup,Email,,Completed,2026-09-08,2026-09-08T20:36:53Z,,ACC-0105,Account,CON-0129,USR-008
+TSK-00351,Email: Re: Menu and POS setup,Email,,Completed,2026-09-08,2026-09-08T20:47:58Z,,ACC-0105,Account,CON-0129,USR-008
+TSK-00352,Email: Re: Staff incentive program,Email,,Completed,2026-09-08,2026-09-08T20:48:01Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00353,Email: Re: Staff incentive program,Email,,Completed,2026-09-08,2026-09-08T20:48:54Z,,ACC-0001,Account,CON-0008,USR-010
+TSK-00354,Email: Re: Menu and POS setup,Email,,Completed,2026-09-08,2026-09-08T20:58:51Z,,ACC-0105,Account,CON-0129,USR-008
+TSK-00355,Email: Re: Menu and POS setup,Email,,Completed,2026-09-08,2026-09-08T20:59:03Z,,ACC-0105,Account,CON-0129,USR-008
+TSK-00356,Email: Re: Menu and POS setup,Email,,Completed,2026-09-08,2026-09-08T21:09:49Z,,ACC-0105,Account,CON-0129,USR-008
+TSK-00357,Email: Re: Tips payout question,Email,,Completed,2026-09-08,2026-09-09T03:34:44Z,,ACC-0221,Account,CON-0283,USR-027
+TSK-00358,Replied: Re: Tips payout question,Email,Email,Completed,2026-09-08,2026-09-09T03:36:31Z,,ACC-0221,Opportunity,CON-0283,USR-004
+TSK-00359,Following up on our call,Task,Touchpoint,Completed,2026-09-09,2026-09-09T02:08:09Z,,ACC-0298,Account,,USR-027
+TSK-00360,Onboarding schedule for Ironleaf Trattoria,Task,Touchpoint,Completed,2026-09-09,2026-09-09T02:22:37Z,,ACC-0298,Account,,USR-027
+TSK-00361,Email: RE: Next steps for your locations,Email,,Completed,2026-09-09,2026-09-09T16:24:49Z,,ACC-0042,Account,CON-0042,USR-015
+TSK-00362,Email: Re: Following up on our call,Email,,Completed,2026-09-09,2026-09-09T17:08:55Z,,ACC-0201,Account,CON-0269,USR-021
+TSK-00363,Email: Re: Following up on our call,Email,,Completed,2026-09-09,2026-09-09T17:19:50Z,,ACC-0201,Account,CON-0269,USR-021
+TSK-00364,Email: Re: Next steps for your locations,Email,,Completed,2026-09-09,2026-09-09T17:19:56Z,,ACC-0042,Account,CON-0042,USR-015
+TSK-00365,Email: Re: Checking in,Email,,Completed,2026-09-09,2026-09-09T18:49:11Z,,ACC-0149,Account,CON-0247,USR-017
+TSK-00366,Email: Checking in,Email,,Completed,2026-09-09,2026-09-09T18:49:16Z,,ACC-0149,Account,CON-0247,USR-017
+TSK-00367,Email: Re: Following up on our call,Email,,Completed,2026-09-09,2026-09-09T19:42:59Z,,ACC-0201,Account,CON-0269,USR-021
+TSK-00368,Email: Re: Training session for your team,Email,,Completed,2026-09-09,2026-09-09T22:27:50Z,,ACC-0145,Account,CON-0246,USR-021
+TSK-00369,Email: Pricing proposal for Brass Oyster Bar,Email,,Completed,2026-09-09,2026-09-10T02:29:46Z,,ACC-0221,Account,CON-0282,USR-027
+TSK-00370,Email: Re: Training session for your team,Email,,Completed,2026-09-10,2026-09-10T14:03:02Z,,ACC-0145,Account,CON-0246,USR-021
+TSK-00371,Next steps for your locations,Call,Follow-up,Completed,2026-09-10,2026-09-10T14:34:24Z,,ACC-0203,Account,CON-0277,USR-030
+TSK-00372,Email: Re: Training session for your team,Email,,Completed,2026-09-10,2026-09-10T14:35:51Z,,ACC-0183,Account,CON-0266,USR-021
+TSK-00373,Email: Re: Terminal delivery update,Email,,Completed,2026-09-10,2026-09-10T18:15:45Z,,ACC-0093,Account,CON-0117,USR-014
+TSK-00374,Email: Tips payout question,Email,,Completed,2026-09-10,2026-09-10T18:15:50Z,,ACC-0263,Account,CON-0300,USR-009
+TSK-00375,Email: Pricing proposal for Mesa Tavern,Email,,Completed,2026-09-10,2026-09-10T18:50:05Z,,ACC-0128,Account,CON-0171,USR-017
+TSK-00376,Email: Pricing proposal for Mesa Tavern,Email,,Completed,2026-09-10,2026-09-10T18:50:09Z,,ACC-0125,Account,CON-0169,USR-017
+TSK-00377,Email: Pricing proposal for Mesa Tavern,Email,,Completed,2026-09-10,2026-09-10T18:50:13Z,,ACC-0126,Account,CON-0170,USR-017
+TSK-00378,Email: Pricing proposal for Mesa Tavern,Email,,Completed,2026-09-10,2026-09-10T18:50:16Z,,ACC-0131,Account,CON-0173,USR-017
+TSK-00379,Terminal delivery update,Task,Touchpoint,Completed,2026-09-10,2026-09-10T19:47:22Z,,ACC-0124,Account,,USR-017
+TSK-00380,Email: Re: Training session for your team,Email,,Completed,2026-09-10,2026-09-10T20:51:05Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00381,Email: Re: Training session for your team,Email,,Completed,2026-09-10,2026-09-10T20:51:29Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00382,Email: Re: Training session for your team,Email,,Completed,2026-09-10,2026-09-10T20:51:46Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00383,Email: Re: Training session for your team,Email,,Completed,2026-09-10,2026-09-10T22:17:48Z,,ACC-0145,Account,CON-0246,USR-021
+TSK-00384,Email: Fwd: Checking in,Email,,Completed,2026-09-10,2026-09-10T23:24:47Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00385,Quick question about your POS,Task,Touchpoint,Completed,2026-09-11,2026-09-11T15:13:21Z,,ACC-0221,Account,,USR-004
+TSK-00386,Email: Re: Checking in,Email,,Completed,2026-09-11,2026-09-11T20:18:46Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00387,Email: Re: Tips payout question,Email,,Completed,2026-09-11,2026-09-11T20:40:53Z,,ACC-0263,Account,CON-0300,USR-009
+TSK-00388,Email: Re: Contract for review,Email,,Completed,2026-09-12,2026-09-12T12:36:51Z,,ACC-0050,Account,CON-0052,USR-015
+TSK-00389,Email: Re: Contract for review,Email,,Completed,2026-09-13,2026-09-13T12:37:53Z,,ACC-0050,Account,CON-0052,USR-015
+TSK-00390,Email: Fwd: Contract for review,Email,,Completed,2026-09-13,2026-09-14T01:04:14Z,,ACC-0262,Account,CON-0299,USR-009
+TSK-00391,Email: Re: Next steps for your locations,Email,,Completed,2026-09-14,2026-09-14T13:53:51Z,,ACC-0042,Account,CON-0042,USR-015
+TSK-00392,Email: Re: Contract for review,Email,,Completed,2026-09-14,2026-09-14T14:49:10Z,,ACC-0262,Account,CON-0299,USR-009
+TSK-00393,Email: RE: Next steps for your locations,Email,,Completed,2026-09-14,2026-09-14T16:49:53Z,,ACC-0042,Account,CON-0042,USR-015
+TSK-00394,Email: Re: Next steps for your locations,Email,,Completed,2026-09-14,2026-09-14T17:01:05Z,,ACC-0042,Account,CON-0042,USR-015
+TSK-00395,Email: Re: Following up on our call,Email,,Completed,2026-09-14,2026-09-14T18:39:58Z,,ACC-0201,Account,CON-0269,USR-021
+TSK-00396,Email: Re: Following up on our call,Email,,Completed,2026-09-14,2026-09-14T19:12:45Z,,ACC-0201,Account,CON-0269,USR-021
+TSK-00397,Email: Re: Following up on our call,Email,,Completed,2026-09-14,2026-09-14T19:23:55Z,,ACC-0201,Account,CON-0269,USR-021
+TSK-00398,Email: Re: Terminal delivery update,Email,,Completed,2026-09-14,2026-09-14T20:41:41Z,,ACC-0093,Account,CON-0117,USR-014
+TSK-00399,Replied: Re: Terminal delivery update,Email,Email,Completed,2026-09-14,2026-09-14T21:03:10Z,,ACC-0093,Account,CON-0117,USR-002
+TSK-00400,Email: Re: Terminal delivery update,Email,,Completed,2026-09-14,2026-09-14T21:03:42Z,,ACC-0093,Account,CON-0117,USR-014
+TSK-00401,Email: Rollout to additional locations,Email,,Completed,2026-09-15,2026-09-15T15:45:04Z,,ACC-0190,Account,CON-0267,USR-021
+TSK-00402,Email: Monthly performance recap - Quarry Kitchen,Email,,Completed,2026-09-15,2026-09-15T15:45:08Z,,ACC-0190,Account,CON-0267,USR-021
+TSK-00403,Email: Re: Monthly performance recap - Quarry Kitchen,Email,,Completed,2026-09-15,2026-09-15T16:17:52Z,,ACC-0183,Account,CON-0266,USR-021
+TSK-00404,Email: Checking in,Email,,Completed,2026-09-15,2026-09-15T16:51:52Z,,ACC-0132,Account,CON-0174,USR-017
+TSK-00405,Email: Re: Checking in,Email,,Completed,2026-09-15,2026-09-15T17:46:51Z,,ACC-0132,Account,CON-0174,USR-017
+TSK-00406,Email: Re: Checking in,Email,,Completed,2026-09-15,2026-09-15T18:41:59Z,,ACC-0149,Account,CON-0247,USR-017
+TSK-00407,Email: Contract for review,Email,,Completed,2026-09-15,2026-09-15T18:51:46Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00408,Email: Re: Checking in,Email,,Completed,2026-09-15,2026-09-15T18:52:55Z,,ACC-0132,Account,CON-0174,USR-017
+TSK-00409,Email: Re: Checking in,Email,,Completed,2026-09-15,2026-09-15T18:53:04Z,,ACC-0149,Account,CON-0247,USR-017
+TSK-00410,Email: Re: Checking in,Email,,Completed,2026-09-15,2026-09-15T19:47:57Z,,ACC-0132,Account,CON-0174,USR-017
+TSK-00411,Email: Pricing proposal for Mesa Eatery,Email,,Completed,2026-09-15,2026-09-15T20:08:47Z,,ACC-0050,Account,CON-0051,USR-015
+TSK-00412,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-09-15,2026-09-15T20:20:41Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00413,Training session for your team,Email,Email,Completed,2026-09-15,2026-09-15T21:56:17Z,,ACC-0145,Account,CON-0222,USR-004
+TSK-00414,Email: Re: Pricing proposal for Mesa Eatery,Email,,Completed,2026-09-15,2026-09-15T22:31:45Z,,ACC-0050,Account,CON-0051,USR-015
+TSK-00415,Email: Re: Checking in,Email,,Completed,2026-09-15,2026-09-15T22:54:51Z,,ACC-0132,Account,CON-0174,USR-017
+TSK-00416,Email: Re: Pricing proposal for Mesa Eatery,Email,,Completed,2026-09-16,2026-09-16T13:23:56Z,,ACC-0050,Account,CON-0051,USR-015
+TSK-00417,Checking in,Email,Email,Completed,2026-09-16,2026-09-16T13:59:29Z,,ACC-0262,Opportunity,CON-0298,USR-011
+TSK-00418,Email: Meeting request,Email,,Completed,2026-09-16,2026-09-16T14:18:47Z,,ACC-0291,Account,CON-0320,USR-012
+TSK-00419,Partnership discussion,Task,Automated Log,Completed,2026-09-16,2026-09-16T14:27:26Z,,ACC-0119,Account,CON-0136,USR-003
+TSK-00420,Following up on our call,Task,Touchpoint,Completed,2026-09-16,2026-09-16T18:07:37Z,,ACC-0288,Account,,USR-012
+TSK-00421,Next steps for your locations,Call,Follow-up,Completed,2026-09-16,2026-09-16T18:36:03Z,,ACC-0203,Account,CON-0277,USR-030
+TSK-00422,Email: Re: Meeting request,Email,,Completed,2026-09-16,2026-09-16T18:53:44Z,,ACC-0291,Account,CON-0320,USR-012
+TSK-00423,Email: Rollout to additional locations,Email,,Completed,2026-09-16,2026-09-16T19:16:02Z,,ACC-0120,Account,CON-0156,USR-017
+TSK-00424,Email: Pay-at-table demo recap,Email,,Completed,2026-09-16,2026-09-16T19:26:49Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00425,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-09-16,2026-09-16T20:10:45Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00426,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-09-16,2026-09-16T20:32:42Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00427,Email: Re: Meeting request,Email,,Completed,2026-09-16,2026-09-16T21:38:52Z,,ACC-0290,Account,CON-0316,USR-012
+TSK-00428,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-09-16,2026-09-16T23:17:44Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00429,Email: Re: Meeting request,Email,,Completed,2026-09-17,2026-09-16T22:33:44Z,,ACC-0291,Account,CON-0320,USR-012
+TSK-00430,Email: Re: Meeting request,Email,,Completed,2026-09-17,2026-09-17T01:51:42Z,,ACC-0290,Account,CON-0316,USR-012
+TSK-00431,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-09-17,2026-09-17T14:19:44Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00432,Contract for review,Task,Touchpoint,Completed,2026-09-17,2026-09-17T15:34:24Z,,ACC-0254,Account,,USR-022
+TSK-00433,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-09-17,2026-09-17T16:20:51Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00434,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-09-17,2026-09-17T16:20:55Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00435,Meeting request,Task,Touchpoint,Completed,2026-09-17,2026-09-17T16:31:00Z,,ACC-0114,Account,,USR-022
+TSK-00436,Rollout to additional locations,Task,Touchpoint,Completed,2026-09-17,2026-09-17T17:03:42Z,,ACC-0045,Account,,USR-015
+TSK-00437,Checking in,Task,Touchpoint,Completed,2026-09-17,2026-09-17T17:07:19Z,,ACC-0052,Account,,USR-015
+TSK-00438,Email: Re: Tips payout question,Email,,Completed,2026-09-17,2026-09-17T17:59:53Z,,ACC-0190,Account,CON-0267,USR-017
+TSK-00439,Email: Re: Tips payout question,Email,,Completed,2026-09-17,2026-09-17T18:21:54Z,,ACC-0190,Account,CON-0267,USR-017
+TSK-00440,Email: Re: Rollout to additional locations,Email,,Completed,2026-09-17,2026-09-17T19:06:02Z,,ACC-0120,Account,CON-0156,USR-017
+TSK-00441,Rollout to additional locations,Email,Email,Completed,2026-09-17,2026-09-17T19:13:47Z,,ACC-0290,Account,CON-0317,USR-004
+TSK-00442,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-09-17,2026-09-17T19:16:59Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00443,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-09-17,2026-09-17T20:11:54Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00444,Following up on our call,Task,Touchpoint,Completed,2026-09-17,2026-09-17T21:37:32Z,,ACC-0221,Account,,USR-004
+TSK-00445,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-09-18,2026-09-18T13:25:51Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00446,Email: Menu and POS setup,Email,,Completed,2026-09-18,2026-09-18T13:25:56Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00447,Terminal delivery update,Task,Touchpoint,Completed,2026-09-18,2026-09-18T14:10:08Z,,ACC-0293,Account,,USR-012
+TSK-00448,Email: Terminal delivery update,Email,,Completed,2026-09-18,2026-09-18T14:20:43Z,,ACC-0305,Account,CON-0329,USR-027
+TSK-00449,Next steps for your locations,Call,Follow-up,Completed,2026-09-18,2026-09-18T15:57:29Z,,ACC-0209,Account,CON-0277,USR-030
+TSK-00450,Email: Re: Rollout to additional locations,Email,,Completed,2026-09-18,2026-09-18T16:54:48Z,,ACC-0190,Account,CON-0267,USR-021
+TSK-00451,Pay-at-table demo recap,Task,Automated Log,Completed,2026-09-18,2026-09-18T18:53:28Z,,ACC-0253,Account,CON-0295,USR-003
+TSK-00452,Onboarding schedule for Wildrye Brasserie,Task,Touchpoint,Completed,2026-09-18,2026-09-18T20:05:26Z,,ACC-0167,Account,,USR-016
+TSK-00453,Quick question about your POS,Task,Touchpoint,Completed,2026-09-18,2026-09-18T20:46:03Z,,ACC-0201,Account,,USR-006
+TSK-00454,Next steps for your locations,Call,Cold call,Completed,2026-09-18,2026-09-18T20:50:21Z,,ACC-0316,Account,,USR-035
+TSK-00455,Next steps for your locations,Call,Cold call,Completed,2026-09-18,2026-09-18T20:50:30Z,,ACC-0316,Account,,USR-035
+TSK-00456,Email: Following up on our call,Email,,Completed,2026-09-18,2026-09-18T21:40:44Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00457,Monthly performance recap - Brass Oyster Bar,Task,Touchpoint,Completed,2026-09-18,2026-09-18T21:44:21Z,,ACC-0253,Account,,USR-022
+TSK-00458,Monthly performance recap - Brass Oyster Bar,Task,Touchpoint,Completed,2026-09-18,2026-09-18T21:49:17Z,,ACC-0237,Account,,USR-022
+TSK-00459,Floor plan and table QR codes,Task,Touchpoint,Completed,2026-09-19,2026-09-18T22:31:47Z,,ACC-0167,Account,,USR-016
+TSK-00460,Loyalty integration,Task,Touchpoint,Completed,2026-09-19,2026-09-19T01:50:52Z,,ACC-0092,Account,,USR-014
+TSK-00461,Pricing proposal for Brass Oyster Bar,Task,Automated Log,Completed,2026-09-19,2026-09-19T13:27:14Z,,ACC-0252,Account,CON-0294,USR-003
+TSK-00462,Email: Re: Partnership discussion,Email,,Completed,2026-09-19,2026-09-19T20:01:46Z,,ACC-0001,Account,CON-0007,USR-014
+TSK-00463,Email: Partnership discussion,Email,,Completed,2026-09-19,2026-09-19T20:01:50Z,,ACC-0001,Account,CON-0007,USR-014
+TSK-00464,Email: Re: Partnership discussion,Email,,Completed,2026-09-19,2026-09-19T22:46:43Z,,ACC-0001,Account,CON-0007,USR-014
+TSK-00465,Training session for your team,Task,Touchpoint,Completed,2026-09-20,2026-09-20T19:57:42Z,,ACC-0120,Account,,USR-017
+TSK-00466,Next steps for your locations,Call,Follow-up,Completed,2026-09-21,2026-09-21T19:22:26Z,,ACC-0211,Account,CON-0277,USR-030
+TSK-00467,Next steps for your locations,Call,Follow-up,Completed,2026-09-21,2026-09-21T19:22:58Z,,ACC-0213,Account,CON-0277,USR-030
+TSK-00468,Next steps for your locations,Call,Follow-up,Completed,2026-09-21,2026-09-21T19:23:27Z,,ACC-0220,Account,CON-0277,USR-030
+TSK-00469,Next steps for your locations,Call,Follow-up,Completed,2026-09-21,2026-09-21T19:23:54Z,,ACC-0212,Account,CON-0277,USR-030
+TSK-00470,Next steps for your locations,Call,Follow-up,Completed,2026-09-21,2026-09-21T19:26:16Z,,ACC-0219,Account,CON-0277,USR-030
+TSK-00471,Next steps for your locations,Call,Follow-up,Completed,2026-09-21,2026-09-21T19:26:51Z,,ACC-0207,Account,CON-0277,USR-030
+TSK-00472,Next steps for your locations,Call,Follow-up,Completed,2026-09-21,2026-09-21T19:27:53Z,,ACC-0214,Account,CON-0277,USR-030
+TSK-00473,Next steps for your locations,Call,Follow-up,Completed,2026-09-21,2026-09-21T19:28:35Z,,ACC-0210,Account,CON-0277,USR-030
+TSK-00474,Next steps for your locations,Call,Follow-up,Completed,2026-09-21,2026-09-21T19:31:21Z,,ACC-0216,Account,CON-0277,USR-030
+TSK-00475,Email: Pay-at-table demo recap,Email,,Completed,2026-09-21,2026-09-21T22:01:49Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00476,Email: Following up on our call,Email,,Completed,2026-09-22,2026-09-22T13:42:01Z,,ACC-0084,Account,CON-0106,USR-017
+TSK-00477,Email: Re: Following up on our call,Email,,Completed,2026-09-22,2026-09-22T15:20:57Z,,ACC-0084,Account,CON-0106,USR-017
+TSK-00478,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-09-22,2026-09-22T16:58:42Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00479,Email: Re: Tips payout question,Email,,Completed,2026-09-22,2026-09-22T17:00:02Z,,ACC-0047,Account,CON-0049,USR-015
+TSK-00480,Email: RE: Meeting request,Email,,Completed,2026-09-22,2026-09-22T17:30:38Z,,ACC-0221,Account,CON-0287,USR-027
+TSK-00481,Email: Re: Following up on our call,Email,,Completed,2026-09-22,2026-09-22T18:49:52Z,,ACC-0084,Account,CON-0106,USR-017
+TSK-00482,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-09-22,2026-09-22T20:27:42Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00483,Email: Re: Following up on our call,Email,,Completed,2026-09-22,2026-09-22T20:28:50Z,,ACC-0084,Account,CON-0106,USR-017
+TSK-00484,Replied: Re: Following up on our call,Email,Email,Completed,2026-09-22,2026-09-22T22:20:31Z,,ACC-0084,Account,CON-0106,USR-002
+TSK-00485,Email: RE: Meeting request,Email,,Completed,2026-09-22,2026-09-30T08:43:00Z,,ACC-0221,Account,CON-0287,USR-010
+TSK-00486,Email: Re: Following up on our call,Email,,Completed,2026-09-23,2026-09-23T13:54:00Z,,ACC-0084,Account,CON-0106,USR-017
+TSK-00487,Replied: Re: Following up on our call,Email,Email,Completed,2026-09-23,2026-09-23T13:57:30Z,,ACC-0084,Account,CON-0106,USR-002
+TSK-00488,Email: Re: Following up on our call,Email,,Completed,2026-09-23,2026-09-23T14:16:02Z,,ACC-0084,Account,CON-0106,USR-017
+TSK-00489,Email: Following up on our call,Email,,Completed,2026-09-23,2026-09-23T14:58:46Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00490,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-09-23,2026-09-23T15:20:46Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00491,Next steps for your locations,Task,Other,Completed,2026-09-23,2026-09-23T16:43:25Z,,ACC-0311,Account,,USR-031
+TSK-00492,Email: Partnership discussion,Email,,Completed,2026-09-23,2026-09-23T17:11:51Z,,ACC-0001,Account,CON-0007,USR-014
+TSK-00493,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-09-23,2026-09-23T17:33:41Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00494,Contract for review,Task,Touchpoint,Completed,2026-09-23,2026-09-23T17:39:39Z,,ACC-0105,Account,,USR-004
+TSK-00495,Email: Onboarding schedule for Mesa Oyster Bar,Email,,Completed,2026-09-23,2026-09-23T17:56:14Z,,ACC-0095,Account,CON-0120,USR-014
+TSK-00496,Email: Loyalty integration,Email,,Completed,2026-09-23,2026-09-23T22:52:40Z,,ACC-0237,Account,CON-0291,USR-027
+TSK-00497,Loyalty integration,Task,Automated Log,Completed,2026-09-24,2026-09-24T02:37:20Z,,ACC-0194,Account,CON-0268,USR-003
+TSK-00498,Following up on our call,Task,Automated Log,Completed,2026-09-24,2026-09-24T02:53:34Z,,ACC-0253,Account,CON-0296,USR-003
+TSK-00499,Terminal delivery update,Email,Email,Completed,2026-09-24,2026-09-24T20:04:35Z,,ACC-0084,Account,CON-0106,USR-002
+TSK-00500,Email: Re: Following up on our call,Email,,Completed,2026-09-24,2026-09-24T20:24:43Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00501,Staff incentive program,Task,Touchpoint,Completed,2026-09-25,2026-09-24T23:18:58Z,,ACC-0151,Account,,USR-006
+TSK-00502,Next steps for your locations,Task,Touchpoint,Completed,2026-09-25,2026-09-25T17:39:18Z,,ACC-0118,Account,,USR-022
+TSK-00503,Onboarding schedule for Brass Oyster Bar,Task,Touchpoint,Completed,2026-09-25,2026-09-25T17:55:25Z,,ACC-0253,Account,,USR-022
+TSK-00504,Email: Re: Tips payout question,Email,,Completed,2026-09-25,2026-09-25T17:57:01Z,,ACC-0047,Account,CON-0049,USR-015
+TSK-00505,Email: Menu and POS setup,Email,,Completed,2026-09-25,2026-09-25T19:47:55Z,,ACC-0275,Account,CON-0307,USR-009
+TSK-00506,Email: Re: Tips payout question,Email,,Completed,2026-09-25,2026-09-25T20:09:03Z,,ACC-0047,Account,CON-0049,USR-015
+TSK-00507,Email: Re: Menu and POS setup,Email,,Completed,2026-09-25,2026-09-25T20:42:51Z,,ACC-0275,Account,CON-0307,USR-009
+TSK-00508,Pricing proposal for Quarry Kitchen,Email,Email,Completed,2026-09-25,2026-09-25T22:15:21Z,,ACC-0178,Opportunity,CON-0261,USR-002
+TSK-00509,Tips payout question,Task,Touchpoint,Completed,2026-09-28,2026-09-28T00:43:18Z,,ACC-0278,Account,,USR-009
+TSK-00510,Checking in,Email,Email,Completed,2026-09-28,2026-09-28T14:15:22Z,,ACC-0221,Opportunity,CON-0284,USR-004
+TSK-00511,Email: Next steps for your locations,Email,,Completed,2026-09-28,2026-09-28T15:26:46Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00512,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-09-28,2026-09-28T15:48:42Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00513,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-09-28,2026-09-28T15:59:43Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00514,Pay-at-table demo recap,Email,Email,Completed,2026-09-29,2026-09-29T15:12:07Z,,ACC-0042,Account,CON-0028,USR-002
+TSK-00515,Replied: Checking in,Email,Email,Completed,2026-09-29,2026-09-29T16:52:04Z,,ACC-0042,Account,CON-0028,USR-002
+TSK-00516,Email: Menu and POS setup,Email,,Completed,2026-09-29,2026-09-29T19:51:44Z,,ACC-0286,Account,CON-0311,USR-012
+TSK-00517,Email: Menu and POS setup,Email,,Completed,2026-09-29,2026-09-29T19:51:47Z,,ACC-0293,Account,CON-0321,USR-012
+TSK-00518,Email: Menu and POS setup,Email,,Completed,2026-09-29,2026-09-29T19:51:47Z,,ACC-0294,Account,CON-0322,USR-012
+TSK-00519,Email: Menu and POS setup,Email,,Completed,2026-09-29,2026-09-29T19:51:51Z,,ACC-0287,Account,CON-0313,USR-012
+TSK-00520,Email: Menu and POS setup,Email,,Completed,2026-09-29,2026-09-29T19:52:01Z,,ACC-0290,Account,CON-0315,USR-012
+TSK-00521,Email: Menu and POS setup,Email,,Completed,2026-09-29,2026-09-29T19:52:05Z,,ACC-0286,Account,CON-0312,USR-012
+TSK-00522,Email: Menu and POS setup,Email,,Completed,2026-09-29,2026-09-29T19:52:06Z,,ACC-0290,Account,CON-0316,USR-012
+TSK-00523,Email: Re: Loyalty integration,Email,,Completed,2026-09-29,2026-09-29T20:04:48Z,,ACC-0093,Account,CON-0117,USR-010
+TSK-00524,Email: Re: Quick question about your POS,Email,,Completed,2026-09-29,2026-09-29T21:17:09Z,,ACC-0001,Account,CON-0021,USR-014
+TSK-00525,Email: Re: Quick question about your POS,Email,,Completed,2026-09-29,2026-09-29T22:03:45Z,,ACC-0001,Account,CON-0021,USR-014
+TSK-00526,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-09-30,2026-09-30T23:49:57Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00527,Tips payout question,Task,Touchpoint,Completed,2026-10-01,2026-10-01T15:04:53Z,,ACC-0054,Account,,USR-015
+TSK-00528,Onboarding schedule for Larkspur Brasserie,Task,Touchpoint,Completed,2026-10-01,2026-10-01T15:18:17Z,,ACC-0114,Account,,USR-022
+TSK-00529,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-01,2026-10-01T15:46:50Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00530,Replied: Re: Rollout to additional locations,Email,Email,Completed,2026-10-01,2026-10-01T19:36:01Z,,ACC-0190,Account,CON-0267,USR-002
+TSK-00531,Email: Re: Tips payout question,Email,,Completed,2026-10-01,2026-10-01T20:00:02Z,,ACC-0047,Account,CON-0049,USR-015
+TSK-00532,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-02,2026-10-02T14:19:53Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00533,Pricing proposal for Larkspur Brasserie,Task,Touchpoint,Completed,2026-10-02,2026-10-02T15:01:18Z,,ACC-0118,Account,,USR-022
+TSK-00534,Onboarding schedule for Brass Oyster Bar,Task,Touchpoint,Completed,2026-10-02,2026-10-02T15:39:34Z,,ACC-0229,Account,,USR-022
+TSK-00535,Email: Terminal delivery update,Email,,Completed,2026-10-02,2026-10-02T17:38:51Z,,ACC-0272,Account,CON-0306,USR-009
+TSK-00536,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-02,2026-10-02T22:45:50Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00537,Next steps for your locations,Task,Touchpoint,Completed,2026-10-02,2026-10-02T22:57:25Z,,ACC-0157,Account,,USR-006
+TSK-00538,Rollout to additional locations,Task,Touchpoint,Completed,2026-10-03,2026-10-03T21:41:12Z,,ACC-0091,Account,,USR-014
+TSK-00539,Checking in,Task,Touchpoint,Completed,2026-10-03,2026-10-03T22:04:00Z,,ACC-0001,Account,,USR-014
+TSK-00540,Loyalty integration,Task,Touchpoint,Completed,2026-10-03,2026-10-03T22:21:43Z,,ACC-0104,Account,,USR-014
+TSK-00541,Onboarding schedule for Ember Trattoria,Task,Automated Log,Completed,2026-10-04,2026-10-04T08:11:18Z,,ACC-0065,Account,CON-0082,USR-003
+TSK-00542,Loyalty integration,Task,Touchpoint,Completed,2026-10-04,2026-10-04T22:55:33Z,,ACC-0090,Account,,USR-026
+TSK-00543,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-05,2026-10-05T15:50:53Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00544,Email: Checking in,Email,,Completed,2026-10-05,2026-10-05T18:02:42Z,,ACC-0286,Account,CON-0312,USR-027
+TSK-00545,Email: Menu and POS setup,Email,,Completed,2026-10-05,2026-10-05T18:35:45Z,,ACC-0290,Account,CON-0318,USR-012
+TSK-00546,Following up on our call,Email,Email,Completed,2026-10-05,2026-10-05T19:28:15Z,,ACC-0145,Account,CON-0239,USR-004
+TSK-00547,Tips payout question,Email,Email,Completed,2026-10-05,2026-10-05T19:40:06Z,,ACC-0290,Account,CON-0317,USR-004
+TSK-00548,Email: Re: Terminal delivery update,Email,,Completed,2026-10-05,2026-10-05T21:43:45Z,,ACC-0272,Account,CON-0306,USR-009
+TSK-00549,Email: Checking in,Email,,Completed,2026-10-05,2026-10-06T04:07:42Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00550,Pricing proposal for Bramble Noodle House,Task,Touchpoint,Completed,2026-10-06,2026-10-06T00:16:34Z,,ACC-0286,Account,,USR-012
+TSK-00551,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-06,2026-10-06T14:04:05Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00552,Email: Re: Meeting request,Email,,Completed,2026-10-06,2026-10-06T15:42:48Z,,ACC-0221,Account,CON-0287,USR-027
+TSK-00553,Email: Re: Meeting request,Email,,Completed,2026-10-06,2026-10-06T15:42:59Z,,ACC-0221,Account,CON-0287,USR-010
+TSK-00554,Email: Re: Menu and POS setup,Email,,Completed,2026-10-06,2026-10-06T16:37:52Z,,ACC-0290,Account,CON-0318,USR-012
+TSK-00555,Email: RE: Meeting request,Email,,Completed,2026-10-06,2026-10-06T16:48:44Z,,ACC-0221,Account,CON-0287,USR-027
+TSK-00556,Email: RE: Meeting request,Email,,Completed,2026-10-06,2026-10-06T16:48:53Z,,ACC-0221,Account,CON-0287,USR-010
+TSK-00557,Staff incentive program,Task,Touchpoint,Completed,2026-10-06,2026-10-06T21:01:28Z,,ACC-0253,Account,,USR-022
+TSK-00558,Email: Partnership discussion,Email,,Completed,2026-10-06,2026-10-06T21:56:45Z,,ACC-0095,Account,CON-0120,USR-014
+TSK-00559,Pay-at-table demo recap,Task,Touchpoint,Completed,2026-10-07,2026-10-07T02:39:36Z,,ACC-0292,Account,,USR-012
+TSK-00560,Email: Re: Floor plan and table QR codes,Email,,Completed,2026-10-07,2026-10-07T13:31:50Z,,ACC-0237,Account,CON-0292,USR-027
+TSK-00561,Email: Re: Floor plan and table QR codes,Email,,Completed,2026-10-07,2026-10-07T13:32:06Z,,ACC-0237,Account,CON-0292,USR-010
+TSK-00562,Email: Next steps for your locations,Email,,Completed,2026-10-07,2026-10-07T14:38:12Z,,ACC-0076,Account,CON-0083,USR-017
+TSK-00563,Email: FW: Quick question about your POS,Email,,Completed,2026-10-07,2026-10-07T14:38:16Z,,ACC-0076,Account,CON-0083,USR-017
+TSK-00564,Email: Re: Partnership discussion,Email,,Completed,2026-10-07,2026-10-07T16:27:49Z,,ACC-0095,Account,CON-0120,USR-014
+TSK-00565,Email: Re: Partnership discussion,Email,,Completed,2026-10-07,2026-10-07T17:01:00Z,,ACC-0095,Account,CON-0120,USR-014
+TSK-00566,Email: RE: FW: Quick question about your POS,Email,,Completed,2026-10-07,2026-10-07T17:23:48Z,,ACC-0076,Account,CON-0083,USR-017
+TSK-00567,Email: Training session for your team,Email,,Completed,2026-10-07,2026-10-07T19:13:47Z,,ACC-0121,Account,CON-0164,USR-017
+TSK-00568,Email: Re: Tips payout question,Email,,Completed,2026-10-07,2026-10-07T19:14:02Z,,ACC-0047,Account,CON-0049,USR-015
+TSK-00569,Email: Training session for your team,Email,,Completed,2026-10-07,2026-10-07T19:14:06Z,,ACC-0121,Account,CON-0164,USR-015
+TSK-00570,Email: Terminal delivery update,Email,,Completed,2026-10-07,2026-10-07T20:07:45Z,,ACC-0287,Account,CON-0313,USR-012
+TSK-00571,Email: Floor plan and table QR codes,Email,,Completed,2026-10-07,2026-10-07T21:02:43Z,,ACC-0290,Account,CON-0316,USR-012
+TSK-00572,Email: Rollout to additional locations,Email,,Completed,2026-10-07,2026-10-07T21:35:44Z,,ACC-0034,Account,CON-0026,USR-014
+TSK-00573,Checking in,Task,Touchpoint,Completed,2026-10-07,2026-10-07T21:45:57Z,,ACC-0272,Account,,USR-009
+TSK-00574,Following up on our call,Task,Touchpoint,Completed,2026-10-08,2026-10-07T23:59:43Z,,ACC-0294,Account,,USR-012
+TSK-00575,Email: Training session for your team,Email,,Completed,2026-10-08,2026-10-08T17:48:45Z,,ACC-0129,Account,CON-0172,USR-017
+TSK-00576,Email: Re: Rollout to additional locations,Email,,Completed,2026-10-08,2026-10-08T18:53:43Z,,ACC-0001,Account,CON-0007,USR-014
+TSK-00577,Email: Meeting request,Email,,Completed,2026-10-08,2026-10-08T19:04:54Z,,ACC-0092,Account,CON-0116,USR-014
+TSK-00578,Email: Re: Meeting request,Email,,Completed,2026-10-08,2026-10-08T21:49:49Z,,ACC-0092,Account,CON-0116,USR-014
+TSK-00579,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-08,2026-10-08T22:44:54Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00580,Email: Intro: sunday x Tidewater Diner,Email,,Completed,2026-10-08,2026-10-08T22:44:59Z,,ACC-0013,Account,CON-0023,USR-014
+TSK-00581,Email: Intro: sunday x Tidewater Diner,Email,,Completed,2026-10-08,2026-10-08T22:45:03Z,,ACC-0001,Account,CON-0016,USR-014
+TSK-00582,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-08,2026-10-08T23:06:51Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00583,Email: Re: Training session for your team,Email,,Completed,2026-10-09,2026-10-09T19:26:56Z,,ACC-0121,Account,CON-0164,USR-015
+TSK-00584,Email: Tips payout question,Email,,Completed,2026-10-09,2026-10-09T19:27:18Z,,ACC-0121,Account,CON-0164,USR-017
+TSK-00585,Email: Re: Training session for your team,Email,,Completed,2026-10-09,2026-10-09T19:27:23Z,,ACC-0121,Account,CON-0164,USR-017
+TSK-00586,Onboarding schedule for Olive Burger Co.,Task,Touchpoint,Completed,2026-10-09,2026-10-09T20:35:24Z,,ACC-0077,Account,,USR-026
+TSK-00587,Menu and POS setup,Task,Touchpoint,Completed,2026-10-10,2026-10-10T01:12:14Z,,ACC-0110,Account,,USR-022
+TSK-00588,Loyalty integration,Task,Touchpoint,Completed,2026-10-10,2026-10-10T02:31:18Z,,ACC-0221,Account,,USR-004
+TSK-00589,Email: Re: Intro: sunday x Tidewater Diner,Email,,Completed,2026-10-10,2026-10-10T17:06:30Z,,ACC-0028,Account,CON-0025,USR-014
+TSK-00590,Email: RE: Tips payout question,Email,,Completed,2026-10-10,2026-10-10T21:30:03Z,,ACC-0042,Account,CON-0028,USR-015
+TSK-00591,Onboarding schedule for Mesa Oyster Bar,Task,Touchpoint,Completed,2026-10-10,2026-10-10T22:47:32Z,,ACC-0094,Account,,USR-014
+TSK-00592,Email: Pricing proposal for Cinder Brasserie,Email,,Completed,2026-10-11,2026-10-11T20:26:49Z,,ACC-0275,Account,CON-0307,USR-009
+TSK-00593,Email: Re: Pricing proposal for Cinder Brasserie,Email,,Completed,2026-10-11,2026-10-11T21:21:47Z,,ACC-0275,Account,CON-0307,USR-009
+TSK-00594,Email: Fwd: Quick question about your POS,Email,,Completed,2026-10-11,2026-10-12T01:23:49Z,,ACC-0262,Account,CON-0298,USR-009
+TSK-00595,Meeting request,Email,Email,Completed,2026-10-11,2026-10-12T01:28:31Z,,ACC-0262,Opportunity,CON-0298,USR-011
+TSK-00596,Next steps for your locations,Task,Touchpoint,Completed,2026-10-12,2026-10-12T03:03:22Z,,ACC-0275,Account,,USR-009
+TSK-00597,Loyalty integration,Task,Touchpoint,Completed,2026-10-12,2026-10-12T05:58:26Z,,ACC-0074,Account,,USR-006
+TSK-00598,Email: Re: Pricing proposal for Cinder Brasserie,Email,,Completed,2026-10-12,2026-10-12T14:03:10Z,,ACC-0275,Account,CON-0307,USR-009
+TSK-00599,Email: Re: Pricing proposal for Cinder Brasserie,Email,,Completed,2026-10-12,2026-10-12T14:13:46Z,,ACC-0275,Account,CON-0307,USR-009
+TSK-00600,Email: Re: Training session for your team,Email,,Completed,2026-10-12,2026-10-12T18:13:47Z,,ACC-0121,Account,CON-0164,USR-015
+TSK-00601,Email: Re: Onboarding schedule for Mesa Tavern,Email,,Completed,2026-10-12,2026-10-12T19:54:45Z,,ACC-0120,Account,CON-0139,USR-017
+TSK-00602,Email: Re: Onboarding schedule for Mesa Tavern,Email,,Completed,2026-10-12,2026-10-12T20:27:44Z,,ACC-0120,Account,CON-0139,USR-017
+TSK-00603,Email: Re: Pricing proposal for Cinder Brasserie,Email,,Completed,2026-10-12,2026-10-12T22:29:44Z,,ACC-0275,Account,CON-0307,USR-009
+TSK-00604,Email: Re: Quick question about your POS,Email,,Completed,2026-10-12,2026-10-12T22:29:48Z,,ACC-0262,Account,CON-0298,USR-009
+TSK-00605,Email: Next steps for your locations,Email,,Completed,2026-10-13,2026-10-13T14:23:49Z,,ACC-0050,Account,CON-0050,USR-015
+TSK-00606,Email: Re: Next steps for your locations,Email,,Completed,2026-10-13,2026-10-13T14:34:47Z,,ACC-0050,Account,CON-0050,USR-015
+TSK-00607,Email: Re: Intro: sunday x Tidewater Diner,Email,,Completed,2026-10-13,2026-10-13T14:45:43Z,,ACC-0028,Account,CON-0025,USR-014
+TSK-00608,Email: Re: Next steps for your locations,Email,,Completed,2026-10-13,2026-10-13T14:45:49Z,,ACC-0042,Account,CON-0037,USR-015
+TSK-00609,Email: Checking in,Email,,Completed,2026-10-13,2026-10-13T15:08:04Z,,ACC-0042,Account,CON-0031,USR-015
+TSK-00610,Email: Re: Checking in,Email,,Completed,2026-10-13,2026-10-13T16:36:13Z,,ACC-0042,Account,CON-0031,USR-015
+TSK-00611,Email: Re: Terminal delivery update,Email,,Completed,2026-10-13,2026-10-13T16:46:42Z,,ACC-0287,Account,CON-0313,USR-012
+TSK-00612,Email: RE: Checking in,Email,,Completed,2026-10-13,2026-10-13T16:47:10Z,,ACC-0042,Account,CON-0031,USR-015
+TSK-00613,Monthly performance recap - Larkspur Brasserie,Email,Email,Completed,2026-10-13,2026-10-13T16:50:14Z,,ACC-0105,Opportunity,CON-0127,USR-004
+TSK-00614,Email: Re: Floor plan and table QR codes,Email,,Completed,2026-10-13,2026-10-13T17:41:42Z,,ACC-0237,Account,CON-0292,USR-027
+TSK-00615,Email: Re: Checking in,Email,,Completed,2026-10-13,2026-10-13T17:41:43Z,,ACC-0042,Account,CON-0031,USR-015
+TSK-00616,Email: Re: Floor plan and table QR codes,Email,,Completed,2026-10-13,2026-10-13T17:42:43Z,,ACC-0237,Account,CON-0292,USR-010
+TSK-00617,Email: Partnership discussion,Email,,Completed,2026-10-13,2026-10-13T20:04:51Z,,ACC-0050,Account,CON-0052,USR-015
+TSK-00618,Email: RE: Floor plan and table QR codes,Email,,Completed,2026-10-13,2026-10-13T20:47:37Z,,ACC-0145,Account,CON-0244,USR-027
+TSK-00619,Email: Re: Checking in,Email,,Completed,2026-10-13,2026-10-13T20:47:42Z,,ACC-0108,Account,CON-0131,USR-027
+TSK-00620,Replied: Re: Checking in,Email,Email,Completed,2026-10-13,2026-10-13T20:49:31Z,,ACC-0108,Account,CON-0131,USR-004
+TSK-00621,Email: Re: Floor plan and table QR codes,Email,,Completed,2026-10-13,2026-10-13T22:48:39Z,,ACC-0237,Account,CON-0292,USR-027
+TSK-00622,Email: Re: Floor plan and table QR codes,Email,,Completed,2026-10-13,2026-10-13T22:50:42Z,,ACC-0237,Account,CON-0292,USR-010
+TSK-00623,Email: Pay-at-table demo recap,Email,,Completed,2026-10-13,2026-10-13T23:21:41Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00624,Email: Terminal delivery update,Email,,Completed,2026-10-13,2026-10-16T19:53:06Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00625,Quick question about your POS,Task,Touchpoint,Completed,2026-10-14,2026-10-13T23:59:24Z,,ACC-0299,Account,,USR-027
+TSK-00626,Email: Re: Checking in,Email,,Completed,2026-10-14,2026-10-14T14:43:48Z,,ACC-0050,Account,CON-0054,USR-015
+TSK-00627,Email: Checking in,Email,,Completed,2026-10-14,2026-10-14T17:17:48Z,,ACC-0045,Account,CON-0048,USR-015
+TSK-00628,Email: Tips payout question,Email,,Completed,2026-10-14,2026-10-14T17:28:46Z,,ACC-0042,Account,CON-0046,USR-015
+TSK-00629,Email: Pay-at-table demo recap,Email,,Completed,2026-10-14,2026-10-14T17:28:51Z,,ACC-0052,Account,CON-0056,USR-015
+TSK-00630,Email: Tips payout question,Email,,Completed,2026-10-14,2026-10-14T17:28:55Z,,ACC-0050,Account,CON-0054,USR-015
+TSK-00631,Email: Intro: sunday x Mesa Eatery,Email,,Completed,2026-10-14,2026-10-14T17:29:00Z,,ACC-0050,Account,CON-0053,USR-015
+TSK-00632,Email: Onboarding schedule for Mesa Eatery,Email,,Completed,2026-10-14,2026-10-14T17:29:03Z,,ACC-0043,Account,CON-0047,USR-015
+TSK-00633,Pay-at-table demo recap,Task,Touchpoint,Completed,2026-10-14,2026-10-14T17:43:15Z,,ACC-0046,Account,,USR-015
+TSK-00634,Email: Re: Quick question about your POS,Email,,Completed,2026-10-14,2026-10-14T17:49:41Z,,ACC-0001,Account,CON-0021,USR-014
+TSK-00635,Email: Re: Quick question about your POS,Email,,Completed,2026-10-14,2026-10-14T18:55:41Z,,ACC-0001,Account,CON-0007,USR-014
+TSK-00636,Email: Re: Floor plan and table QR codes,Email,,Completed,2026-10-14,2026-10-14T21:40:41Z,,ACC-0237,Account,CON-0292,USR-027
+TSK-00637,Email: Re: Floor plan and table QR codes,Email,,Completed,2026-10-14,2026-10-14T21:41:51Z,,ACC-0237,Account,CON-0292,USR-010
+TSK-00638,Email: Re: Quick question about your POS,Email,,Completed,2026-10-14,2026-10-14T23:52:48Z,,ACC-0001,Account,CON-0007,USR-014
+TSK-00639,Email: Fwd: Terminal delivery update,Email,,Completed,2026-10-15,2026-10-15T12:53:40Z,,ACC-0034,Account,CON-0026,USR-014
+TSK-00640,Email: Onboarding schedule for Tidewater Diner,Email,,Completed,2026-10-15,2026-10-15T16:11:45Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00641,Email: Re: Terminal delivery update,Email,,Completed,2026-10-15,2026-10-15T16:22:41Z,,ACC-0001,Account,CON-0007,USR-014
+TSK-00642,Email: Re: Pricing proposal for Cinder Brasserie,Email,,Completed,2026-10-15,2026-10-15T18:35:59Z,,ACC-0275,Account,CON-0307,USR-009
+TSK-00643,Floor plan and table QR codes,Task,Touchpoint,Completed,2026-10-15,2026-10-15T20:44:48Z,,ACC-0052,Account,,USR-015
+TSK-00644,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-16,2026-10-16T14:23:45Z,,ACC-0052,Account,CON-0056,USR-015
+TSK-00645,Email: Re: Floor plan and table QR codes,Email,,Completed,2026-10-16,2026-10-16T15:28:42Z,,ACC-0237,Account,CON-0292,USR-027
+TSK-00646,Email: Monthly performance recap - Brass Oyster Bar,Email,,Completed,2026-10-16,2026-10-16T15:29:48Z,,ACC-0237,Account,CON-0292,USR-010
+TSK-00647,Email: Re: Floor plan and table QR codes,Email,,Completed,2026-10-16,2026-10-16T15:29:54Z,,ACC-0237,Account,CON-0292,USR-010
+TSK-00648,Email: RE: Partnership discussion,Email,,Completed,2026-10-16,2026-10-16T19:20:51Z,,ACC-0050,Account,CON-0052,USR-015
+TSK-00649,Training session for your team,Task,Touchpoint,Completed,2026-10-16,2026-10-16T19:36:28Z,,ACC-0108,Account,,USR-022
+TSK-00650,Quick question about your POS,Task,Touchpoint,Completed,2026-10-16,2026-10-16T19:54:01Z,,ACC-0115,Account,,USR-022
+TSK-00651,Email: Re: Floor plan and table QR codes,Email,,Completed,2026-10-16,2026-10-16T20:47:41Z,,ACC-0237,Account,CON-0292,USR-027
+TSK-00652,Email: Re: Floor plan and table QR codes,Email,,Completed,2026-10-16,2026-10-16T20:48:52Z,,ACC-0237,Account,CON-0292,USR-010
+TSK-00653,Terminal delivery update,Task,Touchpoint,Completed,2026-10-16,2026-10-16T20:49:34Z,,ACC-0034,Account,,USR-014
+TSK-00654,Checking in,Task,Touchpoint,Completed,2026-10-16,2026-10-16T21:12:54Z,,ACC-0253,Account,,USR-022
+TSK-00655,Replied: Meeting request,Email,Email,Completed,2026-10-16,2026-10-17T01:37:30Z,,ACC-0076,Account,CON-0083,USR-033
+TSK-00656,Email: Re: Intro: sunday x Bramble Noodle House,Email,,Completed,2026-10-17,2026-10-17T05:57:41Z,,ACC-0290,Account,CON-0316,USR-012
+TSK-00657,Next steps for your locations,Task,Touchpoint,Completed,2026-10-18,2026-10-17T23:00:24Z,,ACC-0092,Account,,USR-014
+TSK-00658,Pricing proposal for Tidewater Diner,Task,Touchpoint,Completed,2026-10-18,2026-10-17T23:12:35Z,,ACC-0001,Account,,USR-014
+TSK-00659,Monthly performance recap - Hearth Noodle House,Task,Touchpoint,Completed,2026-10-19,2026-10-19T04:45:46Z,,ACC-0152,Account,,USR-006
+TSK-00660,Email: Re: Partnership discussion,Email,,Completed,2026-10-19,2026-10-19T12:06:28Z,,ACC-0050,Account,CON-0052,USR-015
+TSK-00661,Email: Re: Partnership discussion,Email,,Completed,2026-10-19,2026-10-19T15:46:03Z,,ACC-0050,Account,CON-0052,USR-015
+TSK-00662,Email: Re: Meeting request,Email,,Completed,2026-10-19,2026-10-19T16:50:43Z,,ACC-0288,Account,CON-0314,USR-012
+TSK-00663,Email: Re: Intro: sunday x Bramble Noodle House,Email,,Completed,2026-10-19,2026-10-19T16:50:48Z,,ACC-0295,Account,CON-0323,USR-012
+TSK-00664,Intro: sunday x Cinder Brasserie,Task,Automated Log,Completed,2026-10-19,2026-10-19T18:34:03Z,,ACC-0278,Account,CON-0299,USR-003
+TSK-00665,Email: Terminal delivery update,Email,,Completed,2026-10-19,2026-10-19T18:53:42Z,,ACC-0262,Account,CON-0299,USR-009
+TSK-00666,Email: Partnership discussion,Email,,Completed,2026-10-19,2026-10-19T20:08:41Z,,ACC-0290,Account,CON-0319,USR-012
+TSK-00667,Email: Re: Terminal delivery update,Email,,Completed,2026-10-19,2026-10-19T20:10:43Z,,ACC-0262,Account,CON-0299,USR-009
+TSK-00668,Email: Floor plan and table QR codes,Email,,Completed,2026-10-19,2026-10-19T20:20:45Z,,ACC-0050,Account,CON-0052,USR-015
+TSK-00669,Email: Re: Partnership discussion,Email,,Completed,2026-10-19,2026-10-19T20:30:41Z,,ACC-0290,Account,CON-0319,USR-012
+TSK-00670,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-19,2026-10-19T22:20:40Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00671,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-19,2026-10-19T22:31:40Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00672,Email: Re: Checking in,Email,,Completed,2026-10-19,2026-10-19T22:31:44Z,,ACC-0108,Account,CON-0131,USR-010
+TSK-00673,Email: Re: Checking in,Email,,Completed,2026-10-19,2026-10-19T22:31:47Z,,ACC-0108,Account,CON-0131,USR-027
+TSK-00674,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-19,2026-10-19T23:15:41Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00675,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-19,2026-10-19T23:26:42Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00676,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-19,2026-10-19T23:26:47Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00677,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-19,2026-10-19T23:26:51Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00678,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-19,2026-10-19T23:26:55Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00679,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-19,2026-10-20T00:21:40Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00680,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-19,2026-10-20T00:43:40Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00681,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-20,2026-10-20T14:39:42Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00682,Monthly performance recap - Larkspur Brasserie,Email,Email,Completed,2026-10-20,2026-10-20T15:06:26Z,,ACC-0105,Opportunity,CON-0127,USR-004
+TSK-00683,Replied: Re: Partnership discussion,Email,Email,Completed,2026-10-20,2026-10-20T15:21:17Z,,ACC-0105,Opportunity,CON-0125,USR-004
+TSK-00684,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-20,2026-10-20T15:23:43Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00685,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-20,2026-10-20T15:34:42Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00686,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-20,2026-10-20T15:34:46Z,,ACC-0105,Account,CON-0125,USR-010
+TSK-00687,Email: Contract for review,Email,,Completed,2026-10-20,2026-10-20T17:02:42Z,,ACC-0027,Account,CON-0024,USR-014
+TSK-00688,Email: Onboarding schedule for Tidewater Diner,Email,,Completed,2026-10-20,2026-10-20T18:31:02Z,,ACC-0001,Account,CON-0016,USR-014
+TSK-00689,Email: Menu and POS setup,Email,,Completed,2026-10-20,2026-10-20T18:41:40Z,,ACC-0288,Account,CON-0314,USR-012
+TSK-00690,Tips payout question,Email,Email,Completed,2026-10-20,2026-10-20T19:03:17Z,,ACC-0108,Account,CON-0131,USR-004
+TSK-00691,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-20,2026-10-20T19:14:43Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00692,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-20,2026-10-20T19:14:49Z,,ACC-0105,Account,CON-0125,USR-010
+TSK-00693,Monthly performance recap - Larkspur Brasserie,Email,Email,Completed,2026-10-20,2026-10-20T19:24:07Z,,ACC-0105,Opportunity,CON-0125,USR-004
+TSK-00694,Pay-at-table demo recap,Email,Email,Completed,2026-10-20,2026-10-20T20:10:54Z,,ACC-0105,Opportunity,CON-0125,USR-004
+TSK-00695,Replied: Re: Partnership discussion,Email,Email,Completed,2026-10-20,2026-10-20T20:39:30Z,,ACC-0105,Opportunity,CON-0125,USR-004
+TSK-00696,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-20,2026-10-21T00:11:42Z,,ACC-0105,Account,CON-0125,USR-010
+TSK-00697,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-20,2026-10-21T00:11:44Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00698,Email: Loyalty integration,Email,,Completed,2026-10-20,2026-10-21T01:39:41Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00699,Email: Menu and POS setup,Email,,Completed,2026-10-21,2026-10-21T17:18:45Z,,ACC-0237,Account,CON-0292,USR-027
+TSK-00700,Email: RE: Tips payout question,Email,,Completed,2026-10-21,2026-10-21T18:25:02Z,,ACC-0042,Account,CON-0028,USR-015
+TSK-00701,Email: Re: Tips payout question,Email,,Completed,2026-10-21,2026-10-21T18:25:21Z,,ACC-0042,Account,CON-0028,USR-015
+TSK-00702,Replied: Re: Intro: sunday x Ember Trattoria,Email,Email,Completed,2026-10-21,2026-10-21T20:23:32Z,,ACC-0064,Account,CON-0081,USR-002
+TSK-00703,Email: Pricing proposal for Cinder Brasserie,Email,,Completed,2026-10-21,2026-10-21T21:09:54Z,,ACC-0272,Account,CON-0306,USR-009
+TSK-00704,Pay-at-table demo recap,Email,Email,Completed,2026-10-21,2026-10-21T21:28:31Z,,ACC-0059,Account,CON-0077,USR-002
+TSK-00705,Email: Re: Contract for review,Email,,Completed,2026-10-22,2026-10-22T13:50:44Z,,ACC-0027,Account,CON-0024,USR-014
+TSK-00706,Email: Re: Contract for review,Email,,Completed,2026-10-22,2026-10-22T14:23:43Z,,ACC-0027,Account,CON-0024,USR-014
+TSK-00707,Email: Re: Contract for review,Email,,Completed,2026-10-22,2026-10-22T14:23:47Z,,ACC-0027,Account,CON-0024,USR-014
+TSK-00708,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-22,2026-10-22T14:34:44Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00709,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-22,2026-10-22T14:34:53Z,,ACC-0105,Account,CON-0125,USR-010
+TSK-00710,Email: Re: Contract for review,Email,,Completed,2026-10-22,2026-10-22T14:45:43Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00711,Email: Re: Contract for review,Email,,Completed,2026-10-22,2026-10-22T14:56:42Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00712,Email: Re: Contract for review,Email,,Completed,2026-10-22,2026-10-22T14:56:47Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00713,Email: Re: Contract for review,Email,,Completed,2026-10-22,2026-10-22T14:56:52Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00714,Email: Re: Contract for review,Email,,Completed,2026-10-22,2026-10-22T15:07:46Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00715,Email: Re: Contract for review,Email,,Completed,2026-10-22,2026-10-22T15:51:42Z,,ACC-0027,Account,CON-0024,USR-014
+TSK-00716,Email: Re: Meeting request,Email,,Completed,2026-10-22,2026-10-22T15:51:43Z,,ACC-0288,Account,CON-0314,USR-012
+TSK-00717,Email: Fwd: Following up on our call,Email,,Completed,2026-10-22,2026-10-22T16:13:53Z,,ACC-0145,Account,CON-0215,USR-010
+TSK-00718,Email: Re: Contract for review,Email,,Completed,2026-10-22,2026-10-22T16:46:41Z,,ACC-0027,Account,CON-0024,USR-014
+TSK-00719,Email: Re: Contract for review,Email,,Completed,2026-10-22,2026-10-22T16:47:50Z,,ACC-0027,Account,CON-0024,USR-039
+TSK-00720,Email: Re: Contract for review,Email,,Completed,2026-10-22,2026-10-22T16:57:43Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00721,Email: Re: Contract for review,Email,,Completed,2026-10-22,2026-10-22T16:57:49Z,,ACC-0027,Account,CON-0024,USR-014
+TSK-00722,Email: Re: Contract for review,Email,,Completed,2026-10-22,2026-10-22T16:57:52Z,,ACC-0027,Account,CON-0024,USR-014
+TSK-00723,Pay-at-table demo recap,Email,Email,Completed,2026-10-22,2026-10-22T17:08:00Z,,ACC-0059,Opportunity,CON-0077,USR-002
+TSK-00724,Email: Re: Following up on our call,Email,,Completed,2026-10-22,2026-10-22T17:52:43Z,,ACC-0145,Account,CON-0215,USR-010
+TSK-00725,Email: Re: Contract for review,Email,,Completed,2026-10-22,2026-10-22T18:25:48Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00726,Email: Loyalty integration,Email,,Completed,2026-10-22,2026-10-22T19:31:44Z,,ACC-0001,Account,CON-0006,USR-014
+TSK-00727,Email: Re: Contract for review,Email,,Completed,2026-10-22,2026-10-22T20:59:42Z,,ACC-0027,Account,CON-0024,USR-014
+TSK-00728,Email: Re: Contract for review,Email,,Completed,2026-10-22,2026-10-22T21:00:46Z,,ACC-0027,Account,CON-0024,USR-039
+TSK-00729,Checking in,Call,Call,Completed,2026-10-22,2026-10-22T21:34:17Z,7,ACC-0037,Account,CON-0027,USR-038
+TSK-00730,Pay-at-table demo recap,Task,Automated Log,Completed,2026-10-22,2026-10-22T22:30:21Z,,ACC-0115,Account,CON-0133,USR-003
+TSK-00731,Email: Re: Contract for review,Email,,Completed,2026-10-23,2026-10-23T16:04:54Z,,ACC-0027,Account,CON-0024,USR-039
+TSK-00732,Email: Re: Contract for review,Email,,Completed,2026-10-23,2026-10-23T16:14:08Z,,ACC-0027,Account,CON-0024,USR-014
+TSK-00733,Email: Re: Floor plan and table QR codes,Email,,Completed,2026-10-23,2026-10-23T18:15:40Z,,ACC-0145,Account,CON-0244,USR-027
+TSK-00734,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-23,2026-10-23T18:15:44Z,,ACC-0105,Account,CON-0125,USR-010
+TSK-00735,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-23,2026-10-23T18:15:48Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00736,Email: Following up on our call,Email,,Completed,2026-10-23,2026-10-23T19:10:40Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00737,Pay-at-table demo recap,Task,Touchpoint,Completed,2026-10-23,2026-10-23T19:46:32Z,,ACC-0121,Account,,USR-017
+TSK-00738,Quick question about your POS,Task,Touchpoint,Completed,2026-10-23,2026-10-23T20:03:34Z,,ACC-0150,Account,,USR-006
+TSK-00739,Email: Re: Following up on our call,Email,,Completed,2026-10-23,2026-10-23T20:16:46Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00740,Email: Re: Following up on our call,Email,,Completed,2026-10-23,2026-10-23T20:27:41Z,,ACC-0300,Account,CON-0328,USR-027
+TSK-00741,Floor plan and table QR codes,Task,Touchpoint,Completed,2026-10-23,2026-10-23T21:11:43Z,,ACC-0116,Account,,USR-022
+TSK-00742,Menu and POS setup,Task,Touchpoint,Completed,2026-10-23,2026-10-23T22:10:07Z,,ACC-0169,Account,,USR-016
+TSK-00743,Rollout to additional locations,Task,Touchpoint,Completed,2026-10-23,2026-10-23T22:12:57Z,,ACC-0092,Account,,USR-014
+TSK-00744,Contract for review,Task,Touchpoint,Completed,2026-10-23,2026-10-23T22:18:06Z,,ACC-0001,Account,,USR-014
+TSK-00745,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-23,2026-10-23T23:01:43Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00746,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-23,2026-10-23T23:01:46Z,,ACC-0105,Account,CON-0125,USR-010
+TSK-00747,Monthly performance recap - Larkspur Brasserie,Email,Email,Completed,2026-10-23,2026-10-23T23:03:01Z,,ACC-0105,Opportunity,CON-0125,USR-004
+TSK-00748,Email: Re: Checking in,Email,,Completed,2026-10-23,2026-10-23T23:12:43Z,,ACC-0050,Account,CON-0054,USR-015
+TSK-00749,Email: Re: Onboarding schedule for Tidewater Diner,Email,,Completed,2026-10-23,2026-10-23T23:55:44Z,,ACC-0001,Account,CON-0016,USR-014
+TSK-00750,Terminal delivery update,Task,Touchpoint,Completed,2026-10-26,2026-10-26T04:14:07Z,,ACC-0070,Account,,USR-006
+TSK-00751,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-26,2026-10-26T16:39:45Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00752,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-26,2026-10-26T16:39:50Z,,ACC-0105,Account,CON-0125,USR-010
+TSK-00753,Email: Next steps for your locations,Email,,Completed,2026-10-26,2026-10-26T23:48:47Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00754,Email: Re: Staff incentive program,Email,,Completed,2026-10-27,2026-10-27T15:49:52Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00755,Email: Re: Staff incentive program,Email,,Completed,2026-10-27,2026-10-27T15:50:06Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00756,Email: Re: Staff incentive program,Email,,Completed,2026-10-27,2026-10-27T15:50:44Z,,ACC-0001,Account,CON-0008,USR-039
+TSK-00757,Email: Pricing proposal for Mesa Tavern,Email,,Completed,2026-10-27,2026-10-27T16:33:56Z,,ACC-0123,Account,CON-0168,USR-017
+TSK-00758,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-27,2026-10-27T17:28:46Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00759,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-27,2026-10-27T17:28:55Z,,ACC-0105,Account,CON-0125,USR-010
+TSK-00760,Monthly performance recap - Larkspur Brasserie,Email,Email,Completed,2026-10-27,2026-10-27T17:36:02Z,,ACC-0105,Opportunity,CON-0125,USR-004
+TSK-00761,Email: Re: Pricing proposal for Mesa Tavern,Email,,Completed,2026-10-27,2026-10-27T18:02:00Z,,ACC-0121,Account,CON-0164,USR-017
+TSK-00762,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-27,2026-10-27T18:12:46Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00763,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-27,2026-10-27T18:12:49Z,,ACC-0105,Account,CON-0125,USR-010
+TSK-00764,Replied: Re: Pay-at-table demo recap,Email,Email,Completed,2026-10-27,2026-10-27T18:20:01Z,,ACC-0105,Opportunity,CON-0125,USR-004
+TSK-00765,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-27,2026-10-27T18:23:50Z,,ACC-0105,Account,CON-0125,USR-027
+TSK-00766,Email: Re: Pay-at-table demo recap,Email,,Completed,2026-10-27,2026-10-27T18:23:53Z,,ACC-0105,Account,CON-0125,USR-010
+TSK-00767,Email: Re: Following up on our call,Email,,Completed,2026-10-27,2026-10-27T21:52:41Z,,ACC-0300,Account,CON-0328,USR-027
+TSK-00768,Partnership discussion,Task,Touchpoint,Completed,2026-10-28,2026-10-28T15:01:34Z,,ACC-0191,Account,,USR-006
+TSK-00769,Email: Following up on our call,Email,,Completed,2026-10-28,2026-10-28T16:14:10Z,,ACC-0272,Account,CON-0306,USR-009
+TSK-00770,Email: Re: Pricing proposal for Cinder Brasserie,Email,,Completed,2026-10-28,2026-10-28T16:14:14Z,,ACC-0272,Account,CON-0306,USR-009
+TSK-00771,Following up on our call,Task,Touchpoint,Completed,2026-10-28,2026-10-28T18:28:54Z,,ACC-0105,Account,,USR-004
+TSK-00772,Email: Re: Pricing proposal for Mesa Tavern,Email,,Completed,2026-10-28,2026-10-28T22:49:48Z,,ACC-0121,Account,CON-0164,USR-017
+TSK-00773,Email: Re: Rollout to additional locations,Email,,Completed,2026-10-28,2026-10-29T00:32:26Z,,ACC-0297,Account,CON-0326,USR-027
+TSK-00774,Email: Rollout to additional locations,Email,,Completed,2026-10-28,2026-10-29T00:32:30Z,,ACC-0297,Account,CON-0326,USR-027
+TSK-00775,Email: Re: Rollout to additional locations,Email,,Completed,2026-10-28,2026-10-29T00:38:39Z,,ACC-0297,Account,CON-0326,USR-027
+TSK-00776,Email: Re: Rollout to additional locations,Email,,Completed,2026-10-28,2026-10-29T00:49:39Z,,ACC-0297,Account,CON-0326,USR-027
+TSK-00777,Email: Re: Rollout to additional locations,Email,,Completed,2026-10-28,2026-10-29T01:22:39Z,,ACC-0297,Account,CON-0326,USR-027
+TSK-00778,Email: Re: Rollout to additional locations,Email,,Completed,2026-10-28,2026-10-29T03:12:39Z,,ACC-0297,Account,CON-0326,USR-027
+TSK-00779,Email: Re: Rollout to additional locations,Email,,Completed,2026-10-28,2026-10-29T03:12:43Z,,ACC-0297,Account,CON-0326,USR-027
+TSK-00780,Email: Re: Rollout to additional locations,Email,,Completed,2026-10-29,2026-10-29T18:36:40Z,,ACC-0297,Account,CON-0326,USR-027
+TSK-00781,Monthly performance recap - Larkspur Brasserie,Task,Automated Log,Completed,2026-10-31,2026-10-31T21:07:41Z,,ACC-0111,Account,CON-0132,USR-003
+TSK-00782,Email: Pricing proposal for Cinder Brasserie,Email,,Completed,2026-11-01,2026-11-01T15:45:07Z,,ACC-0262,Account,CON-0299,USR-009
+TSK-00783,Email: Contract for review,Email,,Completed,2026-11-01,2026-11-01T15:45:11Z,,ACC-0262,Account,CON-0299,USR-009
+TSK-00784,Email: Floor plan and table QR codes,Email,,Completed,2026-11-01,2026-11-01T18:18:45Z,,ACC-0120,Account,CON-0161,USR-017
+TSK-00785,Email: Re: Menu and POS setup,Email,,Completed,2026-11-02,2026-11-02T15:32:52Z,,ACC-0237,Account,CON-0292,USR-027
+TSK-00786,Rollout to additional locations,Email,Email,Completed,2026-11-02,2026-11-02T15:34:34Z,,ACC-0059,Opportunity,CON-0077,USR-002
+TSK-00787,Email: Re: Contract for review,Email,,Completed,2026-11-02,2026-11-02T16:18:50Z,,ACC-0262,Account,CON-0299,USR-009
+TSK-00788,Email: Re: Floor plan and table QR codes,Email,,Completed,2026-11-02,2026-11-02T16:38:40Z,,ACC-0145,Account,CON-0244,USR-027
+TSK-00789,Email: RE: Floor plan and table QR codes,Email,,Completed,2026-11-02,2026-11-02T17:00:45Z,,ACC-0145,Account,CON-0244,USR-027
+TSK-00790,Email: Terminal delivery update,Email,,Completed,2026-11-02,2026-11-02T19:36:41Z,,ACC-0094,Account,CON-0119,USR-014
+TSK-00791,Email: Re: Staff incentive program,Email,,Completed,2026-11-02,2026-11-02T20:20:47Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00792,Pay-at-table demo recap,Email,Email,Completed,2026-11-02,2026-11-02T21:44:01Z,,ACC-0059,Opportunity,CON-0081,USR-002
+TSK-00793,Email: Checking in,Email,,Completed,2026-11-03,2026-11-03T05:17:41Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00794,Email: Re: Staff incentive program,Email,,Completed,2026-11-03,2026-11-03T15:54:55Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00795,Email: Re: Staff incentive program,Email,,Completed,2026-11-03,2026-11-03T15:55:06Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00796,Email: Re: Staff incentive program,Email,,Completed,2026-11-03,2026-11-03T16:06:57Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00797,Email: Re: Staff incentive program,Email,,Completed,2026-11-03,2026-11-03T16:38:52Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00798,Email: Re: Staff incentive program,Email,,Completed,2026-11-03,2026-11-03T16:39:51Z,,ACC-0001,Account,CON-0008,USR-039
+TSK-00799,Email: Pricing proposal for Tidewater Diner,Email,,Completed,2026-11-03,2026-11-03T20:18:42Z,,ACC-0001,Account,CON-0018,USR-014
+TSK-00800,Email: Re: Onboarding schedule for Tidewater Diner,Email,,Completed,2026-11-03,2026-11-03T20:40:54Z,,ACC-0001,Account,CON-0016,USR-014
+TSK-00801,Email: Re: Staff incentive program,Email,,Completed,2026-11-04,2026-11-04T15:33:53Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00802,Email: Re: Staff incentive program,Email,,Completed,2026-11-04,2026-11-04T15:34:50Z,,ACC-0001,Account,CON-0008,USR-039
+TSK-00803,Email: Re: Pricing proposal for Tidewater Diner,Email,,Completed,2026-11-04,2026-11-04T16:39:44Z,,ACC-0001,Account,CON-0018,USR-014
+TSK-00804,Email: Re: Staff incentive program,Email,,Completed,2026-11-04,2026-11-04T16:50:54Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00805,Email: Re: Staff incentive program,Email,,Completed,2026-11-04,2026-11-04T17:12:52Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00806,Loyalty integration,Task,,Completed,2026-11-04,2026-11-04T21:33:15Z,,ACC-0203,Account,,USR-013
+TSK-00807,Email: Re: Floor plan and table QR codes,Email,,Completed,2026-11-04,2026-11-04T21:48:44Z,,ACC-0120,Account,CON-0161,USR-017
+TSK-00808,Email: Tips payout question,Email,,Completed,2026-11-04,2026-11-05T03:28:43Z,,ACC-0076,Account,CON-0089,USR-017
+TSK-00809,Staff incentive program,Task,Touchpoint,Completed,2026-11-05,2026-11-04T23:01:01Z,,ACC-0117,Account,,USR-022
+TSK-00810,Email: Re: Tips payout question,Email,,Completed,2026-11-05,2026-11-05T15:35:55Z,,ACC-0076,Account,CON-0089,USR-017
+TSK-00811,Email: Following up on our call,Email,,Completed,2026-11-05,2026-11-05T15:56:41Z,,ACC-0288,Account,CON-0314,USR-012
+TSK-00812,Email: Re: Pricing proposal for Tidewater Diner,Email,,Completed,2026-11-05,2026-11-06T00:00:40Z,,ACC-0001,Account,CON-0018,USR-014
+TSK-00813,Email: Re: Pricing proposal for Tidewater Diner,Email,,Completed,2026-11-06,2026-11-06T13:51:46Z,,ACC-0001,Account,CON-0018,USR-014
+TSK-00814,Email: Re: Pricing proposal for Tidewater Diner,Email,,Completed,2026-11-06,2026-11-06T16:36:59Z,,ACC-0001,Account,CON-0018,USR-014
+TSK-00815,Replied: Re: Intro: sunday x Ember Trattoria,Email,Email,Completed,2026-11-06,2026-11-06T20:00:01Z,,ACC-0064,Account,CON-0081,USR-002
+TSK-00816,Partnership discussion,Task,Touchpoint,Completed,2026-11-06,2026-11-06T22:33:32Z,,ACC-0118,Account,,USR-022
+TSK-00817,Monthly performance recap - Larkspur Brasserie,Task,Touchpoint,Completed,2026-11-06,2026-11-06T22:40:42Z,,ACC-0109,Account,,USR-022
+TSK-00818,Email: Re: Pricing proposal for Tidewater Diner,Email,,Completed,2026-11-07,2026-11-07T05:37:48Z,,ACC-0001,Account,CON-0018,USR-014
+TSK-00819,Terminal delivery update,Task,Touchpoint,Completed,2026-11-07,2026-11-07T14:22:20Z,,ACC-0077,Account,,USR-026
+TSK-00820,Tips payout question,Task,Touchpoint,Completed,2026-11-07,2026-11-07T22:06:12Z,,ACC-0001,Account,,USR-014
+TSK-00821,Quick question about your POS,Task,Touchpoint,Completed,2026-11-07,2026-11-07T22:07:54Z,,ACC-0104,Account,,USR-014
+TSK-00822,Contract for review,Task,Touchpoint,Completed,2026-11-09,2026-11-09T01:41:02Z,,ACC-0169,Account,,USR-016
+TSK-00823,Email: Re: Staff incentive program,Email,,Completed,2026-11-09,2026-11-09T17:23:07Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00824,Email: Re: Pricing proposal for Tidewater Diner,Email,,Completed,2026-11-09,2026-11-09T17:55:52Z,,ACC-0001,Account,CON-0018,USR-014
+TSK-00825,Intro: sunday x Ironleaf Social,Task,,Completed,2026-11-09,2026-11-09T18:07:53Z,,ACC-0203,Account,,USR-013
+TSK-00826,Email: Re: Pricing proposal for Tidewater Diner,Email,,Completed,2026-11-09,2026-11-09T18:39:45Z,,ACC-0001,Account,CON-0018,USR-014
+TSK-00827,Email: Staff incentive program,Email,,Completed,2026-11-09,2026-11-09T18:51:47Z,,ACC-0122,Account,CON-0166,USR-017
+TSK-00828,Email: Re: Pricing proposal for Tidewater Diner,Email,,Completed,2026-11-09,2026-11-09T19:12:45Z,,ACC-0001,Account,CON-0018,USR-014
+TSK-00829,Email: Re: Pricing proposal for Tidewater Diner,Email,,Completed,2026-11-09,2026-11-09T19:23:45Z,,ACC-0001,Account,CON-0018,USR-014
+TSK-00830,Email: Loyalty integration,Email,,Completed,2026-11-09,2026-11-09T20:51:46Z,,ACC-0288,Account,CON-0314,USR-012
+TSK-00831,Email: Floor plan and table QR codes,Email,,Completed,2026-11-09,2026-11-09T22:30:49Z,,ACC-0297,Account,CON-0324,USR-027
+TSK-00832,Email: Re: Pricing proposal for Tidewater Diner,Email,,Completed,2026-11-10,2026-11-10T14:16:47Z,,ACC-0001,Account,CON-0018,USR-014
+TSK-00833,Email: Re: Pricing proposal for Tidewater Diner,Email,,Completed,2026-11-10,2026-11-10T15:44:48Z,,ACC-0001,Account,CON-0018,USR-014
+TSK-00834,Email: Re: Staff incentive program,Email,,Completed,2026-11-10,2026-11-10T15:45:12Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00835,Email: Re: Pricing proposal for Tidewater Diner,Email,,Completed,2026-11-10,2026-11-10T16:50:48Z,,ACC-0001,Account,CON-0018,USR-014
+TSK-00836,Email: Re: Staff incentive program,Email,,Completed,2026-11-10,2026-11-10T17:02:10Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00837,Email: Re: Staff incentive program,Email,,Completed,2026-11-10,2026-11-10T17:13:04Z,,ACC-0001,Account,CON-0008,USR-039
+TSK-00838,Email: Re: Staff incentive program,Email,,Completed,2026-11-10,2026-11-10T17:35:02Z,,ACC-0001,Account,CON-0008,USR-039
+TSK-00839,Email: Re: Staff incentive program,Email,,Completed,2026-11-10,2026-11-10T17:46:05Z,,ACC-0001,Account,CON-0008,USR-039
+TSK-00840,Pay-at-table demo recap,Task,Touchpoint,Completed,2026-11-10,2026-11-10T17:52:06Z,,ACC-0002,Account,,USR-014
+TSK-00841,Email: Re: Terminal delivery update,Email,,Completed,2026-11-10,2026-11-10T18:07:49Z,,ACC-0287,Account,CON-0313,USR-012
+TSK-00842,Email: Re: Pricing proposal for Tidewater Diner,Email,,Completed,2026-11-10,2026-11-10T18:18:50Z,,ACC-0001,Account,CON-0018,USR-014
+TSK-00843,Email: Re: Staff incentive program,Email,,Completed,2026-11-10,2026-11-10T19:03:06Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00844,Email: Re: Staff incentive program,Email,,Completed,2026-11-10,2026-11-10T19:14:01Z,,ACC-0001,Account,CON-0007,USR-014
+TSK-00845,Email: Re: Pricing proposal for Tidewater Diner,Email,,Completed,2026-11-10,2026-11-10T19:24:53Z,,ACC-0001,Account,CON-0007,USR-014
+TSK-00846,Intro: sunday x Cinder Brasserie,Call,Call,Completed,2026-11-10,2026-11-10T19:28:39Z,3,ACC-0262,Account,CON-0298,USR-011
+TSK-00847,Floor plan and table QR codes,Email,Email,Completed,2026-11-10,2026-11-10T20:36:20Z,,ACC-0105,Opportunity,CON-0125,USR-004
+TSK-00848,Replied: Re: Onboarding schedule for Larkspur Brasserie,Email,Email,Completed,2026-11-10,2026-11-10T20:48:01Z,,ACC-0105,Opportunity,CON-0125,USR-004
+TSK-00849,Partnership discussion,Task,,Completed,2026-11-10,2026-11-10T21:06:39Z,,ACC-0262,Account,,USR-011
+TSK-00850,Floor plan and table QR codes,Email,Email,Completed,2026-11-10,2026-11-10T21:23:53Z,,ACC-0105,Opportunity,CON-0125,USR-004
+TSK-00851,Email: Monthly performance recap - Cinder Brasserie,Email,,Completed,2026-11-10,2026-11-10T23:48:49Z,,ACC-0278,Account,CON-0308,USR-009
+TSK-00852,Monthly performance recap - Larkspur Brasserie,Email,Email,Completed,2026-11-10,2026-11-10T23:56:30Z,,ACC-0105,Opportunity,CON-0125,USR-004
+TSK-00853,Monthly performance recap - Larkspur Brasserie,Email,Email,Completed,2026-11-11,2026-11-11T15:27:11Z,,ACC-0105,Opportunity,CON-0125,USR-004
+TSK-00854,Email: Quick question about your POS,Email,,Completed,2026-11-11,2026-11-11T16:15:43Z,,ACC-0001,Account,CON-0008,USR-014
+TSK-00855,Email: Quick question about your POS,Email,,Completed,2026-11-11,2026-11-11T16:15:52Z,,ACC-0001,Account,CON-0008,USR-039
+TSK-00856,Email: Re: Quick question about your POS,Email,,Completed,2026-11-11,2026-11-11T16:48:48Z,,ACC-0001,Account,CON-0007,USR-014
+TSK-00857,Email: Re: Quick question about your POS,Email,,Completed,2026-11-11,2026-11-11T17:10:45Z,,ACC-0001,Account,CON-0007,USR-014
+TSK-00858,Email: Re: Quick question about your POS,Email,,Completed,2026-11-11,2026-11-11T17:10:54Z,,ACC-0001,Account,CON-0007,USR-014
+TSK-00859,Email: Re: Quick question about your POS,Email,,Completed,2026-11-11,2026-11-11T17:21:54Z,,ACC-0001,Account,CON-0007,USR-014
+TSK-00860,Monthly performance recap - Larkspur Brasserie,Email,Email,Completed,2026-11-11,2026-11-11T19:21:06Z,,ACC-0105,Opportunity,CON-0125,USR-004
+TSK-00861,Loyalty integration,Task,,Open,2026-11-22,2026-10-23T21:34:57Z,,ACC-0310,Account,,USR-004
+TSK-00862,Pay-at-table demo recap,Task,,Open,2026-11-26,2026-05-27T16:02:32Z,,ACC-0088,Account,,USR-026

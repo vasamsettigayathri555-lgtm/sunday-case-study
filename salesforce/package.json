@@ -1,0 +1,6 @@
+{
+  "name": "group-activity",
+  "private": true,
+  "scripts": { "test:lwc": "sfdx-lwc-jest" },
+  "devDependencies": { "@salesforce/sfdx-lwc-jest": "^7.0.0" }
+}

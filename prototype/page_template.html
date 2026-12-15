@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Group activity timeline (prototype)</title>
+<style>
+body{font:15px/1.45 "Segoe UI",Carlito,Arial,sans-serif;color:#222;background:#f4f6f8;margin:0}
+main{max-width:1180px;margin:0 auto;padding:24px 20px 60px}
+h1{font-size:22px;margin:0;color:#1f3a5f}.note{color:#555;margin:2px 0 18px;font-size:14px}
+.bar{display:flex;flex-wrap:wrap;gap:14px;align-items:end;margin-bottom:14px}
+label{font-size:13px;color:#444;display:grid;gap:3px}
+select,button{font:inherit;padding:7px 10px;border:1px solid #9aa7b5;border-radius:4px;background:#fff;color:#222;max-width:340px}
+button{cursor:pointer;color:#1f3a5f}button[aria-pressed=true]{background:#1f3a5f;color:#fff;border-color:#1f3a5f}
+:focus-visible{outline:2px solid #2f6fb5;outline-offset:2px}
+section{background:#fff;border:1px solid #d5dce3;border-radius:6px;padding:16px 18px}
+h2{font-size:18px;margin:0 0 2px}.sum{margin:0 0 12px;color:#444}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}
+th{text-align:left;background:#e4eaf1;font-weight:600}th,td{padding:7px 9px;border-bottom:1px solid #e1e6eb;vertical-align:top}
+td:first-child{white-space:nowrap}.team{color:#5a6673}.flag{color:#8a4b00;font-weight:600}
+</style></head><body><main>
+<h1>Group activity timeline</h1>
+<p class="note">Working prototype outside Salesforce, running on the anonymized case study dataset. Periods count back from 11 November 2026, the last day a record was created.</p>
+<div class="bar">
+ <label>Account<select id="acc"></select></label>
+ <label id="teamBox">Team<select id="team"></select></label>
+ <label id="daysBox">Period<select id="days"><option value="0">All dates</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option><option value="180">Last 180 days</option></select></label>
+ <button id="bGroup">Group timeline</button><button id="bToday">What this page shows today</button><button id="bQuiet">Quiet groups</button>
+</div>
+<section aria-live="polite"><h2 id="title"></h2><p class="sum" id="sum"></p><div class="wrap"><table><thead id="head"></thead><tbody id="body"></tbody></table></div></section>
+</main><script>
+const D=/*DATA*/null;
+const $=i=>document.getElementById(i),A=D.accounts;
+let view='group';
+const el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
+const topOf=i=>{while(A[i].parent)i=A[i].parent;return i};
+const day=s=>new Date(s+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+for(const t of Object.keys(A).filter(i=>!A[i].parent)){
+  const g=el('optgroup');g.label=`${A[t].name} (${t})`;
+  Object.keys(A).filter(i=>topOf(i)===t).sort((x,y)=>A[y].holding-A[x].holding||x.localeCompare(y)).forEach(i=>{
+    const o=el('option',(A[i].holding?(i===t?'Holding: ':'Sub-holding: '):'')+A[i].name);o.value=i;g.append(o)});
+  $('acc').append(g)}
+const teams=[...new Set(Object.values(D.pages).flat().flatMap(r=>r.who.map(w=>w[1])))].sort();
+$('team').append(new Option('All teams',''),...teams.map(t=>new Option(t,t)));
+function head(h){const r=el('tr');h.forEach(x=>{const c=el('th',x);c.scope='col';r.append(c)});$('head').replaceChildren(r)}
+function draw(){
+  const id=$('acc').value,a=A[id],team=$('team').value,days=+$('days').value;
+  const since=days?new Date(Date.parse(D.asOf)-days*864e5).toISOString().slice(0,10):'';
+  if(!a.holding&&view==='group')view='today';
+  $('bGroup').textContent=a.holding?'Group timeline':'Open group timeline';
+  for(const [b,v] of [['bGroup','group'],['bToday','today'],['bQuiet','quiet']])$(b).setAttribute('aria-pressed',view===v);
+  for(const b of ['teamBox','daysBox'])$(b).style.visibility=view==='quiet'?'hidden':'visible';
+  if(view==='quiet')return quiet();
+  const all=view==='group'?D.timelines[id]:D.pages[id],rows=all.filter(r=>r.date>=since&&(!team||r.who.some(w=>w[1]===team)));
+  $('title').textContent=`${a.name} (${id})`;
+  $('sum').textContent=`${rows.length} ${rows.length===1?'row':'rows'}, newest first${days?`, since ${day(since)}`:''}. `+(view==='group'?'Everything logged on this holding and the accounts below it. Copies of a meeting are shown once.':'Only what was logged on this account.');
+  head(['Date','Type','Subject','Who','Logged on','Contact']);
+  $('body').replaceChildren(...rows.map(r=>{const t=el('tr'),d=el('td',day(r.date));
+    if(r.date>D.asOf)d.append(el('div','Upcoming','flag'));
+    const w=el('td');r.who.forEach(([n,m])=>{const p=el('div',n+' ');p.append(el('span',`(${m})`,'team'));w.append(p)});
+    t.append(d,el('td',r.type),el('td',r.subject),w,el('td',(A[r.account].holding?'Holding: ':'')+A[r.account].name),el('td',r.contact));return t}));
+}
+function quiet(){
+  $('title').textContent='Last contact by group';
+  $('sum').textContent=`As of ${day(D.asOf)}. Automated and future-dated activity is ignored.`;
+  head(['Group','Last contact','Days ago','Status']);
+  const rows=Object.entries(D.last).map(([i,d])=>[i,d,Math.round((Date.parse(D.asOf)-Date.parse(d))/864e5)]).sort((x,y)=>y[2]-x[2]);
+  $('body').replaceChildren(...rows.map(([i,d,n])=>{const t=el('tr');t.append(el('td',`${A[i].name} (${i})`),el('td',day(d)),el('td',n),el('td',n>=30?'Quiet for 30 days or more':n>=14?'Quiet for 14 days or more':'Active',n>=14?'flag':''));return t}));
+}
+$('acc').onchange=()=>{view=A[$('acc').value].holding?'group':'today';draw()};
+$('team').onchange=$('days').onchange=draw;
+$('bGroup').onclick=()=>{const id=$('acc').value;if(!A[id].holding)$('acc').value=topOf(id);view='group';draw()};
+$('bToday').onclick=()=>{view='today';draw()};$('bQuiet').onclick=()=>{view='quiet';draw()};
+$('acc').value='ACC-0262';draw();
+</script></body></html>

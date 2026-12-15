@@ -1,0 +1,62 @@
+<template>
+    <lightning-card title={cardTitle} icon-name="standard:timesheet">
+        <lightning-button-icon slot="actions" icon-name="utility:refresh" alternative-text="Refresh"
+            onclick={handleRefresh}></lightning-button-icon>
+
+        <div class="slds-p-horizontal_medium">
+            <div class="slds-grid slds-gutters slds-wrap slds-m-bottom_small">
+                <lightning-combobox class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3" name="days" label="Period"
+                    value={days} options={periodOptions} onchange={handleFilter}></lightning-combobox>
+                <lightning-combobox class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3" name="team" label="Team"
+                    value={team} options={teamOptions} onchange={handleFilter}></lightning-combobox>
+                <lightning-combobox class="slds-col slds-size_1-of-1 slds-medium-size_1-of-3" name="type" label="Type"
+                    value={type} options={typeOptions} onchange={handleFilter}></lightning-combobox>
+            </div>
+
+            <div lwc:if={isLoading} class="slds-is-relative spinner">
+                <lightning-spinner alternative-text="Loading" size="small"></lightning-spinner>
+            </div>
+
+            <p lwc:if={errorMessage} class="slds-text-color_error" role="alert">{errorMessage}</p>
+
+            <template lwc:if={hasContacts}>
+                <h3 class="slds-text-title_bold slds-m-bottom_xx-small">Who has been in touch</h3>
+                <ul class="slds-m-bottom_medium people">
+                    <template for:each={peopleInTouch} for:item="person">
+                        <li key={person.key} class="person">
+                            <strong>{person.name}</strong> ({person.team}), last
+                            <lightning-formatted-date-time value={person.last} month="short" day="numeric"
+                                time-zone="UTC"></lightning-formatted-date-time>
+                        </li>
+                    </template>
+                </ul>
+            </template>
+
+            <p lwc:if={emptyMessage} class="slds-text-color_weak slds-p-vertical_medium empty">{emptyMessage}</p>
+
+            <ul lwc:if={hasRows}>
+                <template for:each={visibleRows} for:item="row">
+                    <li key={row.key} class="slds-border_top slds-p-vertical_x-small row">
+                        <div class="slds-grid slds-grid_align-spread">
+                            <span class="slds-truncate">
+                                <lightning-icon icon-name={row.icon} size="x-small" alternative-text={row.type}
+                                    class="slds-m-right_x-small"></lightning-icon>
+                                <button class="slds-button subject" data-id={row.recordId}
+                                    onclick={handleOpen}>{row.label}</button>
+                                <lightning-badge lwc:if={row.isUpcoming} label="Upcoming"
+                                    class="slds-m-left_x-small"></lightning-badge>
+                            </span>
+                            <lightning-formatted-date-time value={row.activityDate} year="numeric" month="short"
+                                day="numeric" time-zone="UTC" class="slds-no-flex"></lightning-formatted-date-time>
+                        </div>
+                        <div class="slds-text-body_small slds-text-color_weak details">{row.details}</div>
+                    </li>
+                </template>
+            </ul>
+
+            <p lwc:if={isTruncated} class="slds-text-color_weak slds-p-vertical_small">
+                Showing the 500 most recent records. Choose a shorter period to see a complete list.
+            </p>
+        </div>
+    </lightning-card>
+</template>

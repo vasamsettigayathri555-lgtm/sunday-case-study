@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Group Activity</label>
+    <pluralLabel>Group Activities</pluralLabel>
+    <description>One row per activity per holding that should show it. Written only by GroupActivityService. The Task or Event stays the source of truth.</description>
+    <nameField>
+        <displayFormat>GA-{000000}</displayFormat>
+        <label>Group Activity Number</label>
+        <type>AutoNumber</type>
+    </nameField>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <enableReports>true</enableReports>
+    <sharingModel>ControlledByParent</sharingModel>
+</CustomObject>
